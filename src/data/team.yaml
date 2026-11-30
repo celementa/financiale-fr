@@ -30,13 +30,13 @@ carole-mallet:
 # --- CM&A -------------------------------------------------------------------------
 christine-leroy:
   name: "Christine Leroy"
-  photo: /images/Q57nIuhbsfogEZk4o1gctBhN8.jpg
+  photo: /images/team-christine-leroy.jpg
   email: christine.leroy@capitalmanagers.fr
   memberships:
     - { brand: cma, pole: direction, role: "Associée – Directrice générale CM&A", specialty: "Spécialisée en contrôle de gestion" }
 charles-antoine-bouvet:
   name: "Charles-Antoine Bouvet"
-  photo: /images/PBnZcZvSfH5dUQz53cc2oI6o40.jpg
+  photo: /images/team-charles-antoine-bouvet.jpg
   email: charles-antoine.bouvet@capitalmanagers.fr
   memberships:
     - { brand: cma, pole: experts, role: "Associé", specialty: "Spécialisé en offre commerciale" }
@@ -60,19 +60,19 @@ sylvie-brien:
     - { brand: cma, pole: operations, role: "", specialty: "Spécialisée en Family Office" }
 pierre-marchais:
   name: "Pierre Marchais"
-  photo: /images/WldQvgI1cS0jMKxe6SW9QltaPo.jpg
+  photo: /images/team-pierre-marchais.jpg
   email: pierre.marchais@capitalmanagers.fr
   memberships:
     - { brand: cma, pole: operations, role: "", specialty: "Spécialisé en ingénierie patrimoniale & relation clients" }
 carine-metahri:
   name: "Carine Metahri"
-  photo: /images/sPAcj3qf63AGAJdLkmfCDmF2Ts.jpg
+  photo: /images/team-carine-metahri.jpg
   email: carine.metahri@capitalmanagers.fr
   memberships:
     - { brand: cma, pole: operations, role: "", specialty: "Spécialisée en ingénierie patrimoniale" }
 gang-li:
   name: "Gang Li"
-  photo: /images/RmfjMaF8Uh0kVOnPjvy6xRmeww.jpg
+  photo: /images/team-gang-li.jpg
   email: gang.li@capitalmanagers.fr
   memberships:
     - { brand: cma, pole: operations, role: "", specialty: "Spécialisé en relation corporate et contrôle de gestion" }
@@ -90,7 +90,7 @@ nathalie-fitoussi:
 # --- Financiale Gestion Privée (et Meyon) -----------------------------------------
 anne-emmanuelle-bannier:
   name: "Anne-Emmanuelle Bannier"
-  photo: /images/DBFKh7Ua6dreNygceIbltdvlvQ.jpg
+  photo: /images/team-anne-emmanuelle-bannier.jpg
   email: anne@financiale.fr
   memberships:
     - { brand: financiale-gestion-privee, pole: experts, role: "Associée", specialty: "Spécialisée en allocation d'actifs, stratégie patrimoniale" }
@@ -115,7 +115,7 @@ jacques-loisel:
     - { brand: financiale-gestion-privee, pole: experts, role: "Senior advisor" }
 joel-villecroze:
   name: "Joël Villecroze"
-  photo: /images/j1QV7cetOF4iakYFiBLf4ynZQ.png
+  photo: /images/team-joel-villecroze.jpg
   email: joel@financiale.fr
   memberships:
     - { brand: financiale-gestion-privee, pole: experts, role: "Senior advisor", specialty: "Région Paca" }
@@ -139,7 +139,7 @@ constantin-de-la-monneraye:
     - { brand: financiale-gestion-privee, pole: experts, role: "Gestion de patrimoine" }
 domitille-murat:
   name: "Domitille Murat"
-  photo: /images/9ypyzHWrBWEyzkCw5rE1u4GmZW8.jpg
+  photo: /images/team-domitille-murat.jpg
   email: domitille@financiale.fr
   memberships:
     - { brand: financiale-gestion-privee, pole: operations, role: "Chargée des opérations" }
@@ -148,6 +148,6 @@ domitille-murat:
 # --- Financiale Sport ---------------------------------------------------------------
 gentian-cani:
   name: "Gentian Cani"
-  photo: /images/xBI9xWSh04yF9aqXYU8bHWWtiw.png
+  photo: /images/team-gentian-cani.jpg
   memberships:
     - { brand: financiale-sport, pole: experts, role: "Senior advisor", specialty: "Spécialisé en accompagnement international des sportifs" }
