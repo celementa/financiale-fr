@@ -1,9 +1,9 @@
 # Page Contact — textes et champs du formulaire.
 seo:
   title: "Contact — Financiale, cabinet de gestion de patrimoine à Paris"
-  description: "Un premier échange confidentiel, sans engagement. Un conseiller senior vous rappelle sous 48h."
+  description: "Un premier échange confidentiel, sans engagement. Un conseiller senior vous rappelle sous 24h."
 title: "Parlons de votre patrimoine."
-text: "Un premier échange confidentiel, sans engagement. Un conseiller senior vous rappelle sous 48h."
+text: "Un premier échange confidentiel, sans engagement. Un conseiller senior vous rappelle sous 24h."
 officeTitle: "Financiale — Paris"
 # Bureaux affichés sur la page contact (lien « Itinéraire » vers la carte)
 offices:
@@ -17,7 +17,7 @@ images:
   - /images/QdRL6kHXc42e9QgQMdUc0Ss30w.jpg
   - /images/ZIPpBrIzorsjw2JDzNHug8VJOFI.jpeg
 submitLabel: "Demander mon diagnostic"
-successMessage: "Merci. Votre demande a bien été envoyée — un conseiller vous rappelle sous 48h."
+successMessage: "Merci. Votre demande a bien été envoyée — un conseiller vous rappelle sous 24h."
 errorMessage: "L'envoi a échoué. Merci de réessayer ou de nous appeler au 01 45 25 29 69."
 privacyNotice: >-
   Les informations recueillies sont utilisées uniquement par Financiale pour répondre à votre demande

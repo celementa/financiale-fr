@@ -66,16 +66,14 @@ blocks:
   - type: team
     eyebrow: "Notre équipe"
     title: "Votre patrimoine entre les mains d'experts confirmés."
-    members: [vincent-mallet, carole-mallet, anne-emmanuelle-bannier]
-    roles:
-      vincent-mallet: "Associé fondateur"
-      carole-mallet: "Associée"
-    link: { label: "Découvrir toute l'équipe", href: /financiale }
+    members: [anne-emmanuelle-bannier, ludovic-farnault, ophelie-rouet]
+    brand: financiale-gestion-privee
+    link: { label: "Découvrir toute l'équipe", href: /gestion-privee#equipe }
 
   - type: related
     eyebrow: "Expertises liées"
     title: "Une vision globale"
-    link: { label: "Toutes nos expertises", href: /nos-expertises }
+    link: { label: "Toutes nos expertises", href: /gestion-privee }
     items:
       - { title: "Courtage d'assurance", text: "Garanties locatives, assurance emprunteur, prévoyance — protéger vos investissements immobiliers à chaque étape.", image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg, href: /courtage-assurance }
       - { title: "Investissements immobiliers", text: "Structuration, financement, optimisation fiscale — construire et développer un patrimoine immobilier performant.", image: /images/Fj7eU5lyfeLews9ZPDGlWVtKHk.jpg, href: /investissements-immobiliers }
@@ -83,6 +81,5 @@ blocks:
 
   - type: cta
     title: "Dans 10 ans, vous serez heureux d'avoir agi aujourd'hui."
-    text: "Un expert retraite Financiale prend contact avec vous sous 48h pour une projection confidentielle de votre situation, sans engagement."
     image: /images/UgyDNpcnPgePJ0zk2J7ZUjHI.jpg
-    cta: { label: "Demander mon diagnostic", href: /contact }
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

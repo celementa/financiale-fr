@@ -9,7 +9,9 @@ Tout le contenu du site est dans des fichiers texte. Toute modification passe pa
 | Le texte d'une page | `src/content/pages/<page>.yaml` (`index.yaml` = accueil) |
 | Un article de blog / en ajouter un | `src/content/blog/<slug>.md` |
 | Le menu, le pied de page, l'adresse, le téléphone | `src/data/site.yaml` |
-| Un membre de l'équipe (nom, titre, photo) | `src/data/team.yaml` |
+| Un membre de l'équipe (nom, photo, e-mail, marques, pôle, rôle) | `src/data/team.yaml` |
+| Une marque du groupe (bandeau, page Le Groupe, adresses) | `src/data/brands.yaml` |
+| Une nouvelle page de marque | copier `src/content/pages/_modele-marque.yaml` |
 | La page contact et les choix du formulaire | `src/data/contact.yaml` |
 | Les mentions légales | `src/data/mentions-legales.md` |
 | L'avertissement sous les encadrés « Bon à savoir » | `disclaimer` dans `src/data/site.yaml` |
@@ -46,7 +48,10 @@ blocks:
 | `focus` | Zoom sur un dispositif + « Bon à savoir » | `eyebrow`, `title`, `image`, `paragraphs[]`, `box[]`, `disclaimer: true` |
 | `process` | Méthode en étapes | `eyebrow`, `title`, `image`, `steps[]` (`label`, `title`, `text`), `cta`, `tone` |
 | `team` | Portraits de l'équipe | `eyebrow`, `title`, `members[]` (identifiants de team.yaml), `roles` (titres propres à la page), `link` |
-| `teamCarousel` | Équipe élargie défilante | `title`, `members[]` |
+| `teamDirectory` | Trombinoscope filtrable par pôle | `title`, `brand` (facultatif : filtre sur une marque), `showLeaders` |
+| `brandBanner` | Bandeau défilant des marques | — |
+| `brandIntro` | Présentation d'une ou plusieurs marques | `brand` ou `brands[]`, `title`, `text` |
+| `brands` | Grille des marques du groupe | `title`, `text` |
 | `related` | Expertises liées | `eyebrow`, `title`, `link`, `items[]` (`title`, `text`, `image`, `href`) |
 | `cta` | Appel à l'action final | `title`, `text`, `image`, `cta` |
 | `pillars` | 3 grandes cartes (accueil) | `eyebrow`, `title`, `link`, `logo`, `items[]` |

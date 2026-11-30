@@ -1,0 +1,52 @@
+---
+/**
+ * Présentation d'une marque en tête de sa page (modèle de page marque réutilisable).
+ * `brand` : identifiant dans src/data/brands.yaml ; `brands` : plusieurs marques présentées ensemble
+ * (ex. Financiale Gestion Privée + Meyon). Texte, nom complet, logo et adresse viennent de brands.yaml
+ * sauf si la page les remplace (`title`, `text`).
+ */
+import Img from '../Img.astro';
+import { brands, addresses } from '../../lib/data';
+const { eyebrow, title, text, brand, brands: list, showAddress = true } = Astro.props;
+const ids: string[] = list ?? (brand ? [brand] : []);
+const items = ids.map((id) => ({ id, ...brands[id] }));
+const addr = items[0] ? addresses[items[0].addressKey] : undefined;
+---
+<section class="section section--paper brand-intro">
+  <div class="container brand-intro__grid">
+    <div>
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      <div class="brand-intro__names">
+        {items.map((b) => (
+          <div class="brand-intro__name" id={b.id === 'meyon' ? 'meyon' : undefined}>
+            {b.logo ? <Img src={b.logo} alt={b.name} sizes="220px" widths={[220, 440]} /> : <p class="brand-intro__wordmark">{b.name}</p>}
+            {b.fullName && <p class="brand-intro__full">{b.fullName}</p>}
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="brand-intro__body">
+      {title && <h2 class="h3">{title}</h2>}
+      <p class="lead">{text ?? items.map((b) => b.description).join(' ')}</p>
+      {showAddress && addr && (
+        <p class="brand-intro__addr">
+          <a href={addr.mapsUrl} rel="noopener" target="_blank">{addr.line}</a><br />
+          <a href={`tel:${addr.phoneIntl}`}>{addr.phone}</a>
+        </p>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .brand-intro__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .brand-intro__names { display: grid; gap: 1.5rem; }
+  .brand-intro__name { scroll-margin-top: calc(var(--header-h) + 2rem); }
+  .brand-intro__wordmark { font-family: var(--font-display); font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem); line-height: 1.05; color: var(--navy); margin: 0; }
+  .brand-intro__full { font-size: var(--fs-small); text-transform: uppercase; letter-spacing: .06em; color: var(--bronze); margin-top: .5rem; }
+  .brand-intro__body h2 { margin-bottom: 1.5rem; }
+  .brand-intro__addr { margin-top: 2rem; font-size: var(--fs-small); line-height: 1.8; }
+  .brand-intro__addr a { text-decoration: underline; text-underline-offset: 3px; }
+  .brand-intro__addr a:hover { color: var(--bronze); }
+  @media (max-width: 900px) { .brand-intro__grid { grid-template-columns: 1fr; } }
+</style>

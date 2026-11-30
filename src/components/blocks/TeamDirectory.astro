@@ -1,0 +1,98 @@
+---
+/**
+ * Trombinoscope filtrable par pôle.
+ * - Page Le Groupe : `showLeaders: true`, sans `brand` → direction du groupe en tête, puis tout le groupe.
+ * - Page marque    : `brand: <id>` → équipe de la marque uniquement, mêmes filtres.
+ * Données : src/data/team.yaml (+ src/data/brands.yaml).
+ */
+import Img from '../Img.astro';
+import { directory, leaders, poles, poleOrder, brands, obfuscate } from '../../lib/data';
+
+const { eyebrow, title, text, brand, showLeaders = false, anchor = 'equipe' } = Astro.props;
+const cards = directory(brand);
+const top = showLeaders ? leaders() : [];
+const present = poleOrder.filter((p) => cards.some((c) => c.pole === p));
+const uid = `td-${brand ?? 'groupe'}`;
+const brandName = (id: string) => brands[id]?.name ?? id;
+---
+<section class="section section--paper directory" id={anchor} data-directory>
+  <div class="container">
+    {eyebrow && <div class="divider"><p class="eyebrow">{eyebrow}</p></div>}
+    <div class="section-head">
+      <h2>{title}</h2>
+      {text && <p>{text}</p>}
+    </div>
+
+    {top.length > 0 && (
+      <ul class="directory__leaders">
+        {top.map((m) => (
+          <li class="reveal">
+            <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 60vw, 320px" widths={[320, 640]} /></div>
+            <h3 class="h4">{m.name}</h3>
+            <p class="directory__role">{m.role}</p>
+            {m.specialty && <p class="directory__spec">{m.specialty}</p>}
+          </li>
+        ))}
+      </ul>
+    )}
+
+    {present.length > 1 && (
+      <div class="directory__filters" role="group" aria-label="Filtrer par pôle">
+        <button type="button" aria-pressed="true" data-filter="all">Tous</button>
+        {present.map((p) => <button type="button" aria-pressed="false" data-filter={p}>{poles[p]}</button>)}
+      </div>
+    )}
+
+    <ul class="directory__grid" id={uid}>
+      {cards.map((m) => (
+        <li data-pole={m.pole}>
+          <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 45vw, 240px" widths={[240, 480]} /></div>
+          <h3 class="h5">{m.name}</h3>
+          {m.role && <p class="directory__role">{m.role}</p>}
+          {m.specialty && <p class="directory__spec">{m.specialty}</p>}
+          {!brand && m.brands.length > 0 && <p class="directory__brands">{m.brands.map(brandName).join(' · ')}</p>}
+          {m.email && <a class="directory__email" href={`mailto:${m.email}`} set:html={obfuscate(m.email)} />}
+        </li>
+      ))}
+    </ul>
+    <p class="directory__empty" hidden data-empty>Aucun membre dans ce pôle.</p>
+  </div>
+</section>
+
+<style>
+  .directory__leaders { list-style: none; margin: 0 0 clamp(3rem, 6vw, 4.5rem); padding: 0 0 clamp(2.5rem, 5vw, 3.5rem); display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 2.5rem; border-bottom: 1px solid var(--line-dark); }
+  .directory__filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2.25rem; }
+  .directory__filters button {
+    font-size: var(--fs-small); font-weight: 500; padding: .55rem 1rem; cursor: pointer;
+    background: transparent; color: var(--navy); border: 1px solid var(--navy); border-radius: 999px;
+    transition: background .2s ease, color .2s ease;
+  }
+  .directory__filters button:hover { background: rgba(27,45,69,.08); }
+  .directory__filters button[aria-pressed='true'] { background: var(--navy); color: var(--paper); }
+  .directory__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.25rem; }
+  .directory__grid li[hidden] { display: none; }
+  .directory__photo { aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #e7e5e2; margin-bottom: 1.1rem; }
+  .directory__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .directory__role { font-size: .8125rem; font-weight: 500; text-transform: uppercase; margin: .25rem 0 .5rem; letter-spacing: .02em; }
+  .directory__spec { font-size: .875rem; margin-bottom: .5rem; }
+  .directory__brands { font-size: .8125rem; color: var(--bronze); margin-bottom: .4rem; }
+  .directory__email { font-size: .8125rem; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; word-break: break-all; }
+  .directory__email:hover { color: var(--bronze); }
+  @media (max-width: 1000px) { .directory__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 700px) { .directory__grid, .directory__leaders { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-directory]').forEach((root) => {
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+    const items = [...root.querySelectorAll<HTMLElement>('[data-pole]')];
+    const empty = root.querySelector<HTMLElement>('[data-empty]');
+    buttons.forEach((btn) => btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      let shown = 0;
+      items.forEach((li) => { const on = f === 'all' || li.dataset.pole === f; li.hidden = !on; if (on) shown++; });
+      if (empty) empty.hidden = shown > 0;
+    }));
+  });
+</script>

@@ -3,8 +3,8 @@
 import Img from '../Img.astro';
 import Button from '../Button.astro';
 import { members as resolve } from '../../lib/data';
-const { eyebrow, title, members = [], roles = {}, link } = Astro.props;
-const list = resolve(members, roles);
+const { eyebrow, title, members = [], roles = {}, brand, link } = Astro.props;
+const list = resolve(members, roles, brand);
 ---
 <section class="section section--paper team">
   <div class="container">

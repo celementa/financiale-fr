@@ -23,8 +23,9 @@ interface Props {
   type?: 'website' | 'article';
   noindex?: boolean;
   jsonLd?: Record<string, unknown>[];
+  footerAddresses?: string[];
 }
-const { title, description, image, type = 'website', noindex = false, jsonLd = [] } = Astro.props;
+const { title, description, image, type = 'website', noindex = false, jsonLd = [], footerAddresses } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 
@@ -87,7 +88,7 @@ const organization = {
     <main id="contenu">
       <slot />
     </main>
-    <Footer />
+    <Footer addresses={footerAddresses} />
 
     <script>
       // Apparition progressive des sections (respecte prefers-reduced-motion via CSS)

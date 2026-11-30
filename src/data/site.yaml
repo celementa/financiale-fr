@@ -1,5 +1,5 @@
 # Réglages globaux du site : navigation, pied de page, coordonnées.
-name: "Financiale"
+name: "Groupe Financiale"
 legalName: "SARL Financiale Gestion Privée"
 url: "https://www.financiale.fr"
 phone: "01 45 25 29 69"
@@ -11,19 +11,16 @@ address:
   city: "Paris"
   country: "FR"
 mapsUrl: "https://maps.app.goo.gl/LeUAmMKD2JFrY1mZA"
-# Autres bureaux (affichés dans le pied de page sous le siège)
-otherAddresses:
-  - "17, avenue de l'Opéra – 75001 Paris"
 
 logo: /images/4187RpK6xsO25wmMxQB8SdBI98.svg        # logo sombre (en-tête)
 logoLight: /images/yQzyQAPElR1Jrq9WO9c8kpGSM.png    # logo clair (pied de page)
 
+# Le logo renvoie à l'accueil : pas d'onglet « Accueil ».
 nav:
-  - { label: "Accueil", href: / }
-  - { label: "Financiale", href: /financiale }
-  - { label: "Nos expertises", href: /nos-expertises }
-  - { label: "Sport", href: /sport }
+  - { label: "Le Groupe", href: /le-groupe }
+  - { label: "Gestion privée", href: /gestion-privee }
   - { label: "Family Office", href: /family-office }
+  - { label: "Sport", href: /sport }
 navCta: { label: "Contact", href: /contact }
 
 footer:
@@ -32,10 +29,10 @@ footer:
     - title: "Menu"
       links:
         - { label: "Accueil", href: / }
-        - { label: "Financiale", href: /financiale }
-        - { label: "Nos expertises", href: /nos-expertises }
-        - { label: "Sport", href: /sport }
+        - { label: "Le Groupe", href: /le-groupe }
+        - { label: "Gestion privée", href: /gestion-privee }
         - { label: "Family Office", href: /family-office }
+        - { label: "Sport", href: /sport }
         - { label: "Blog", href: /blog }
     - title: "Expertises"
       links:
@@ -58,14 +55,11 @@ footer:
     linkedin: ""
   credit: { label: "Créé par Celementa", href: "https://celementa.com" }
   legal: >-
-    SARL FINANCIALE GESTION PRIVEE à capital variable (minimum 1 000 €) – 521 653 857 RCS PARIS – APE 6622Z -
-    Enregistrée à l’ORIAS (www.orias.fr) sous le n° 18000397 en qualité de Courtier en assurance,
-    Conseiller en investissements financiers adhérent de la CNCGP, association agréée par l’Autorité
-    des Marchés Financiers, et Courtier en opérations de banque et services de paiement. Carte
-    Transaction sur immeubles et fonds de commerce n° CPI 7501 2018 000 027 297 délivrée par la CCI de
-    Paris-Ile-de-France, ne peut recevoir aucun fonds, effet ou valeur. Assureur et garant : MMA IARD
-    Assurances Mutuelles 14 boulevard Marie et Alexandre Oyon 72030 Le Mans CEDEX 9. N° Responsabilité
-    Civile Professionnelle 112.786.342 - Adhérent n° 230795
+    Groupe Financiale : MEKOR, SAS au capital de 11 286 €, RCS Paris 994 106 250, holding du groupe.
+    Financiale Gestion Privée (ORIAS n° 18000397) et Capital Managers & Associés (ORIAS n° 10057521) :
+    conseillers en investissements financiers adhérents de la CNCGP, association agréée par l’Autorité
+    des marchés financiers, courtiers en assurance et courtiers en opérations de banque et en services
+    de paiement. Informations réglementaires complètes dans les mentions légales.
 
 # Mention affichée sous chaque encadré « Bon à savoir » (disclaimer: true)
 disclaimer: >-

@@ -1,30 +1,29 @@
 ---
 title: "Mentions légales et informations réglementaires"
-updated: "24 novembre 2026"
+updated: "30 novembre 2026"
 ---
 
 <!--
   Passages surlignés en jaune (<mark class="a-valider">) : en attente de réponse ou de validation du client.
   Retirer la balise <mark> une fois le point validé, et le bandeau ci-dessous quand il n'en reste plus.
 -->
-<div class="a-valider-note">Les passages <mark class="a-valider">surlignés en jaune</mark> sont en attente de validation par Financiale avant la mise en ligne.</div>
+<div class="a-valider-note">Les passages <mark class="a-valider">surlignés en jaune</mark> sont en attente de validation par le Groupe Financiale avant la mise en ligne.</div>
 
 ## 1. Éditeur du site
 
-Le site www.financiale.fr est édité par :
+Le site www.financiale.fr est le site du Groupe Financiale. <mark class="a-valider">Éditeur à confirmer : MEKOR (holding du groupe) ou Financiale Gestion Privée.</mark>
 
-**FINANCIALE GESTION PRIVÉE** (nom commercial : Financiale)<br>
-Société à responsabilité limitée (SARL) à capital variable, minimum de 1 000 €<br>
+**MEKOR** (holding du Groupe Financiale)<br>
+Société par actions simplifiée (SAS) au capital de 11 286 €<br>
 Siège social : 62, rue La Boétie – 75008 Paris<br>
-Immatriculée au RCS de Paris sous le numéro 521 653 857<br>
-Code APE : 6622Z<br>
-N° de TVA intracommunautaire : FR55521653857<br>
-Téléphone : 01 45 25 29 69<br>
-E-mail : contact@financiale.fr
+Immatriculée au RCS de Paris sous le numéro 994 106 250<br>
+Président : Vincent Mallet – Directrice générale : Carole Mallet<br>
+MEKOR est une société holding et ne dispose d'aucun agrément ou statut réglementé : les activités de conseil et d'intermédiation sont exercées par les sociétés du groupe présentées à la section 5.<br>
+Téléphone : 01 45 25 29 69 – E-mail : contact@financiale.fr
 
 ## 2. Directeur de la publication
 
-Vincent Mallet, en qualité de représentant légal de Financiale Gestion Privée.<br>
+Vincent Mallet, en qualité de Président du Groupe Financiale.<br>
 Contact : 62, rue La Boétie – 75008 Paris – 01 45 25 29 69 – contact@financiale.fr
 
 ## 3. Hébergeur
@@ -35,7 +34,15 @@ Contact : 62, rue La Boétie – 75008 Paris – 01 45 25 29 69 – contact@fina
 
 Site conçu et réalisé par Celementa – [celementa.com](https://celementa.com).
 
-## 5. Statuts réglementaires
+## 5. Sociétés du groupe et statuts réglementaires
+
+Les activités réglementées du groupe sont exercées par deux sociétés distinctes, chacune sous son propre statut.
+
+### 5.1 Financiale Gestion Privée (marques Financiale Gestion Privée, Meyon et Financiale Sport)
+
+**FINANCIALE GESTION PRIVÉE** – SARL à capital variable, minimum de 1 000 €<br>
+Siège social : 62, rue La Boétie – 75008 Paris – Tél. : 01 45 25 29 69<br>
+RCS Paris 521 653 857 – Code APE : 6622Z – N° de TVA intracommunautaire : FR55521653857
 
 Financiale Gestion Privée est immatriculée à l'ORIAS (Organisme pour le registre unique des intermédiaires en assurance, banque et finance – [www.orias.fr](https://www.orias.fr)) sous le numéro **18000397**, au titre des activités suivantes :
 
@@ -49,13 +56,28 @@ Financiale Gestion Privée est immatriculée à l'ORIAS (Organisme pour le regis
 
 L'immatriculation peut être vérifiée sur [www.orias.fr](https://www.orias.fr).
 
+### 5.2 Capital Managers & Associés (CM&A, family office)
+
+**CAPITAL MANAGERS & ASSOCIÉS** – SAS au capital de 35 000 €<br>
+Siège social : 17, avenue de l'Opéra – 75001 Paris – Tél. : 01 49 27 09 88<br>
+RCS Paris 523 727 220 – Code APE : 7022Z – Siret : 523 727 220 00023<br>
+Président : Vincent Mallet – Directrice générale : Christine Leroy
+
+Capital Managers & Associés est immatriculée à l'ORIAS sous le numéro **10057521**, au titre des activités suivantes :
+
+- **Conseiller en investissements financiers (CIF)**, adhérent de la CNCGP sous le n° <mark class="a-valider">[numéro d'adhérent CNCGP à confirmer]</mark>, association agréée par l'Autorité des Marchés Financiers (AMF).
+- **Courtier en assurance (COA)**.
+- **Courtier en opérations de banque et en services de paiement (COBSP)**.
+
+**Assurance de responsabilité civile professionnelle et garantie financière** : <mark class="a-valider">[assureur, adresse, n° de contrat à confirmer]</mark>.
+
 ## 6. Traitement des réclamations et médiation
 
-Pour toute réclamation, le client peut s'adresser à son conseiller habituel ou au cabinet :
+Pour toute réclamation, le client peut s'adresser à son conseiller habituel ou à la société du groupe avec laquelle il est en relation :
 
-- Par courrier : Financiale Gestion Privée – Service réclamations – 62, rue La Boétie – 75008 Paris
+- Par courrier : Financiale Gestion Privée – Service réclamations – 62, rue La Boétie – 75008 Paris, ou Capital Managers & Associés – Service réclamations – 17, avenue de l'Opéra – 75001 Paris
 - Par e-mail : partenaires@financiale.fr
-- Responsable du traitement des réclamations : Carole Mallet
+- Responsable du traitement des réclamations : Carole Mallet <mark class="a-valider">(à confirmer pour CM&A)</mark>
 
 Le cabinet s'engage à accuser réception de la réclamation dans un délai de 10 jours ouvrables maximum à compter de sa réception (sauf si la réponse est apportée dans ce délai) et à y répondre dans un délai de 2 mois maximum à compter de sa réception.
 
@@ -63,6 +85,8 @@ En cas de désaccord persistant, et après épuisement des voies de recours inte
 
 - **Pour l'activité de CIF** : le Médiateur de l'AMF – Autorité des Marchés Financiers, 17 place de la Bourse – 75082 Paris Cedex 02 – formulaire en ligne : [www.amf-france.org/fr/le-mediateur](https://www.amf-france.org/fr/le-mediateur)
 - **Pour les activités de courtage en assurance, d'IOBSP et de transaction immobilière** : CMAP – Médiation de la consommation, 39 avenue Franklin D. Roosevelt – 75008 Paris – consommation@cmap.fr – [www.cmap.fr](https://www.cmap.fr)
+
+<mark class="a-valider">Médiateurs de Capital Managers & Associés à confirmer (identiques à ceux de Financiale Gestion Privée ?).</mark>
 
 À défaut de règlement amiable, le litige pourra être porté devant les tribunaux compétents.
 
@@ -72,7 +96,7 @@ Les informations présentées sur ce site sont fournies à titre purement inform
 
 ## 8. Propriété intellectuelle
 
-L'ensemble des contenus du site (textes, images, logos, graphismes, vidéos) est la propriété exclusive de Financiale Gestion Privée ou de ses partenaires. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.
+L'ensemble des contenus du site (textes, images, logos, graphismes, vidéos) est la propriété exclusive des sociétés du Groupe Financiale ou de leurs partenaires. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.
 
 <a id="donnees"></a>
 
@@ -82,11 +106,11 @@ L'ensemble des contenus du site (textes, images, logos, graphismes, vidéos) est
 
 ### Responsable de traitement
 
-Financiale Gestion Privée, SARL, 62, rue La Boétie – 75008 Paris, représentée par Vincent Mallet.
+Chaque société du groupe est responsable des traitements qu'elle met en œuvre pour ses propres clients : Financiale Gestion Privée, SARL, 62, rue La Boétie – 75008 Paris, et Capital Managers & Associés, SAS, 17, avenue de l'Opéra – 75001 Paris, toutes deux représentées par Vincent Mallet.
 
 ### Référent données personnelles
 
-Carole Mallet – partenaires@financiale.fr
+Carole Mallet – partenaires@financiale.fr <mark class="a-valider">(une adresse dédiée aux données personnelles est en cours de création)</mark>
 
 ### Finalités et bases légales
 
@@ -104,7 +128,7 @@ Les données signalées comme obligatoires dans les formulaires sont nécessaire
 
 ### Destinataires
 
-Les données sont destinées aux collaborateurs habilités de Financiale Gestion Privée. Elles peuvent être transmises, dans la limite nécessaire, aux compagnies d'assurance, établissements bancaires, sociétés de gestion et partenaires auprès desquels un contrat est souscrit, aux autorités de contrôle et administrations lorsque la loi l'exige, ainsi qu'aux prestataires techniques du cabinet : hébergement du site, Harvest, Microsoft (Windows, Copilot, SharePoint), Claude (Anthropic) et Far Invest 1.
+Les données sont destinées aux collaborateurs habilités de la société du groupe concernée. Elles peuvent être transmises, dans la limite nécessaire, aux compagnies d'assurance, établissements bancaires, sociétés de gestion et partenaires auprès desquels un contrat est souscrit, aux autorités de contrôle et administrations lorsque la loi l'exige, ainsi qu'aux prestataires techniques du cabinet : hébergement du site, Harvest, Microsoft (Windows, Copilot, SharePoint), Claude (Anthropic) et Far Invest 1.
 
 ### Transferts hors Union européenne
 

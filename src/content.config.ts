@@ -6,7 +6,7 @@ import { z } from 'astro/zod';
 const BLOCK_TYPES = [
   'hero', 'about', 'pillars', 'services', 'sportTeaser', 'process', 'cta',
   'stats', 'statsBanner', 'context', 'quote', 'tabs', 'carousel', 'testimonial',
-  'team', 'teamCarousel', 'features', 'comparison', 'story', 'values', 'focus', 'related',
+  'team', 'teamDirectory', 'brandBanner', 'brandIntro', 'brands', 'features', 'comparison', 'story', 'values', 'focus', 'related',
 ] as const;
 
 /**
@@ -15,7 +15,7 @@ const BLOCK_TYPES = [
  * Les champs propres à chaque bloc sont documentés dans docs/CONTENU.md.
  */
 const pages = defineCollection({
-  loader: glob({ pattern: '*.yaml', base: './src/content/pages' }),
+  loader: glob({ pattern: '[!_]*.yaml', base: './src/content/pages' }), // les fichiers « _… » sont des modèles
   schema: z.object({
     slug: z.string(),
     seo: z.object({
@@ -23,6 +23,8 @@ const pages = defineCollection({
       description: z.string().max(170),
       image: z.string().optional(),
     }),
+    // Adresses du pied de page pour cette page (clés de brands.yaml > _addresses). Par défaut : toutes.
+    footer: z.array(z.string()).optional(),
     blocks: z.array(
       z.object({ type: z.enum(BLOCK_TYPES) }).passthrough(),
     ),

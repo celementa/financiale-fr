@@ -5,22 +5,22 @@
 route {
 	# --- Ancien site financiale.fr (Flow) ---------------------------------
 	redir /index.html / permanent
-	redir /financiale.html /financiale permanent
+	redir /financiale.html /le-groupe permanent
 	redir /contact.html /contact permanent
 	redir /mentions-legales.html /mentions-legales permanent
 	redir /myfinanciale.html /contact permanent
 	redir /chef-d-entreprise.html /accompagnement-dirigeant permanent
-	redir /profession_liberale.html /nos-expertises permanent
-	redir /salarie.html /nos-expertises permanent
+	redir /profession_liberale.html /gestion-privee permanent
+	redir /salarie.html /gestion-privee permanent
 	redir /retraite.html /preparer-votre-retraite permanent
 
-	redir /catalogue/vos-besoins.html /nos-expertises permanent
+	redir /catalogue/vos-besoins.html /gestion-privee permanent
 	redir /catalogue/vos-besoins/anticiper-votre-transmission.html /aide-juridique-fiscale permanent
 	redir /catalogue/vos-besoins/comment-generer-des-revenus-complementaires.html /preparer-votre-retraite permanent
 	redir /catalogue/vos-besoins/comment-optimiser-sa-fiscalite.html /aide-juridique-fiscale permanent
 	redir /catalogue/vos-besoins/proteger-vos-proches.html /courtage-assurance permanent
 
-	redir /catalogue/nos-expertises.html /nos-expertises permanent
+	redir /catalogue/nos-expertises.html /gestion-privee permanent
 	redir /catalogue/nos-expertises/accompagnement-du-dirigeant-dentreprise.html /accompagnement-dirigeant permanent
 	redir /catalogue/nos-expertises/aide-juridique-et-fiscale.html /aide-juridique-fiscale permanent
 	redir /catalogue/nos-expertises/athlete-office.html /sport permanent
@@ -30,6 +30,12 @@ route {
 	redir /catalogue/nos-expertises/family-office1.html /family-office permanent
 	redir /catalogue/nos-expertises/preparer-votre-retraite.html /preparer-votre-retraite permanent
 	redir /catalogue/nos-expertises/gestion-financiere1.html /gestion-financiere permanent
+
+	# --- Pages renommées (restructuration du 30/11/2026) --------------------
+	redir /financiale /le-groupe permanent
+	redir /nos-expertises /gestion-privee permanent
+	redir /meyon /gestion-privee#meyon permanent
+	redir /cma /family-office permanent
 
 	# --- Préversion Framer (URL accentuées) --------------------------------
 	redir "/mentions-l%C3%A9gales" /mentions-legales permanent

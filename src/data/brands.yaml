@@ -1,0 +1,64 @@
+# Marques du Groupe Financiale.
+# Cette liste alimente : le bandeau des marques (accueil, Le Groupe), la présentation des marques
+# (page Le Groupe), les filtres du trombinoscope et le bloc de présentation de chaque page marque.
+#
+# AJOUTER UNE MARQUE (ex. après un rachat) :
+#   1. ajouter une entrée ci-dessous (l'identifiant sert dans team.yaml et dans la page) ;
+#   2. ajouter la marque aux membres concernés dans src/data/team.yaml (memberships) ;
+#   3. dupliquer src/content/pages/_modele-marque.yaml en <slug>.yaml et l'adapter.
+# Le bandeau, la page Le Groupe et le trombinoscope se mettent à jour automatiquement.
+
+financiale-gestion-privee:
+  name: "Financiale Gestion Privée"
+  bannerLabel: "FINANCIALE GESTION PRIVÉE"
+  href: /gestion-privee
+  entity: "Financiale Gestion Privée (SARL)"
+  logo: ""            # logo à venir : laisser vide pour afficher le nom en texte
+  description: "Conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite et transmission, pour les dirigeants, les familles, les expatriés et les particuliers."
+  addressKey: boetie
+
+meyon:
+  name: "Meyon"
+  bannerLabel: "MEYON"
+  href: /gestion-privee#meyon
+  entity: "Marque de Financiale Gestion Privée"
+  logo: ""
+  description: "Meyon a rejoint Financiale Gestion Privée : ses clients bénéficient de la même offre de gestion privée et du même accompagnement."
+  addressKey: boetie
+
+financiale-sport:
+  name: "Financiale Sport"
+  bannerLabel: "FINANCIALE SPORT"
+  href: /sport
+  entity: "Marque de Financiale Gestion Privée"
+  logo: ""
+  description: "Carrières courtes, revenus élevés et irréguliers, exposition médiatique : un accompagnement patrimonial pensé pour les sportifs de haut niveau."
+  addressKey: boetie
+
+cma:
+  name: "CM&A"
+  fullName: "Capital Managers & Associés"
+  bannerLabel: "CM&A"
+  href: /family-office
+  entity: "Capital Managers & Associés (SAS)"
+  logo: ""
+  description: "Le family office du groupe : coordination globale des actifs, reporting institutionnel, gouvernance familiale et relation avec vos conseils juridiques et fiscaux."
+  addressKey: opera
+
+# Ordre d'affichage dans le bandeau (cf. brief : CM&A · MEYON · FINANCIALE SPORT · FINANCIALE GESTION PRIVÉE)
+_order: [cma, meyon, financiale-sport, financiale-gestion-privee]
+
+# Adresses des bureaux (réutilisées par le pied de page et les pages marque)
+_addresses:
+  boetie:
+    label: "Financiale — Paris 8e"
+    line: "62, rue la Boétie – 75008 Paris"
+    phone: "01 45 25 29 69"
+    phoneIntl: "+33145252969"
+    mapsUrl: "https://maps.app.goo.gl/LeUAmMKD2JFrY1mZA"
+  opera:
+    label: "CM&A — Paris 1er"
+    line: "17, avenue de l'Opéra – 75001 Paris"
+    phone: "01 49 27 09 88"
+    phoneIntl: "+33149270988"
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=17+avenue+de+l%27Op%C3%A9ra+75001+Paris"

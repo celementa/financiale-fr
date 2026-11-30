@@ -1,8 +1,9 @@
 ---
 import { url } from '../../lib/url';
-/** « Une vision globale » : 3 cartes image (Patrimoine / Sport / Family Office). */
+/** « Une vision globale » : 3 cartes image (Gestion privée / Sport / Family Office), chacune avec « Découvrir ». */
 import Img from '../Img.astro';
 import LinkArrow from '../LinkArrow.astro';
+import Arrow from '../Arrow.astro';
 const { eyebrow, title, link, logo, items = [] } = Astro.props;
 ---
 <section class="section section--navy pillars">
@@ -21,6 +22,7 @@ const { eyebrow, title, link, logo, items = [] } = Astro.props;
             <div class="card__body">
               <h3 class="card__title">{it.title}</h3>
               <p>{it.text}</p>
+              <span class="card__more">{it.cta ?? 'Découvrir'} <Arrow size={14} /></span>
             </div>
           </a>
         </li>
@@ -38,6 +40,8 @@ const { eyebrow, title, link, logo, items = [] } = Astro.props;
   .card__logo { position: absolute; top: 1.25rem; left: 1.25rem; width: 120px; z-index: 1; }
   .card__body { position: absolute; left: 1.25rem; right: 1.25rem; bottom: 1.5rem; z-index: 1; }
   .card__title { font-size: var(--fs-h3); margin-bottom: .75rem; }
+  .card__more { display: inline-flex; align-items: center; gap: .6rem; margin-top: 1.1rem; padding: .55rem .9rem; font-size: var(--fs-small); font-weight: 500; border: 1px solid rgba(245,245,244,.6); transition: background .2s ease, color .2s ease; }
+  .card:hover .card__more { background: var(--paper); color: var(--navy); }
   .card__body p { font-size: var(--fs-small); line-height: 1.45; max-width: 22rem; }
   @media (max-width: 760px) { .pillars__grid { grid-template-columns: 1fr; } }
 </style>

@@ -1,0 +1,43 @@
+---
+/** Bandeau défilant des marques du groupe (texte cliquable ; logo si renseigné dans brands.yaml). */
+import Img from './Img.astro';
+import { brandList } from '../lib/data';
+import { url } from '../lib/url';
+const { tone = 'light' } = Astro.props;
+const items = brandList;
+---
+<nav class:list={['brands', `brands--${tone}`]} aria-label="Les marques du Groupe Financiale">
+  <div class="brands__track">
+    {[0, 1, 2, 3].map((copy) => (
+      <ul aria-hidden={copy > 0 ? 'true' : undefined}>
+        {items.map((b) => (
+          <li>
+            <a href={url(b.href)} tabindex={copy > 0 ? -1 : undefined}>
+              {b.logo ? <Img src={b.logo} alt={b.name} sizes="160px" widths={[160, 320]} /> : <span>{b.bannerLabel}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</nav>
+
+<style>
+  .brands { overflow: hidden; border-block: 1px solid var(--line-dark); background: var(--paper); }
+  .brands--dark { background: var(--navy); border-color: var(--line-light); color: var(--paper); }
+  .brands__track { display: flex; width: max-content; animation: brands-scroll 40s linear infinite; }
+  .brands:hover .brands__track, .brands:focus-within .brands__track { animation-play-state: paused; }
+  .brands ul { list-style: none; margin: 0; padding: 0; display: flex; }
+  .brands li { display: flex; align-items: center; }
+  .brands li::after { content: '·'; color: var(--bronze); padding-inline: clamp(1.5rem, 4vw, 3rem); font-size: 1.25rem; }
+  .brands a { display: block; padding-block: 1.4rem; font-family: var(--font-display); font-size: clamp(1.1rem, 1rem + .6vw, 1.6rem); letter-spacing: .08em; white-space: nowrap; transition: color .2s ease; }
+  .brands a:hover { color: var(--bronze); }
+  .brands--dark a:hover { color: var(--gold); }
+  .brands a :global(img) { height: 36px; width: auto; }
+  @keyframes brands-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .brands__track { animation: none; width: auto; }
+    .brands ul[aria-hidden] { display: none; }
+    .brands ul { flex-wrap: wrap; justify-content: center; }
+  }
+</style>

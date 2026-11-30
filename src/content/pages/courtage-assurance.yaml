@@ -65,16 +65,14 @@ blocks:
   - type: team
     eyebrow: "Notre équipe"
     title: "Votre patrimoine entre les mains d'experts confirmés."
-    members: [vincent-mallet, carole-mallet, anne-emmanuelle-bannier]
-    roles:
-      vincent-mallet: "Associé fondateur"
-      carole-mallet: "Associée"
-    link: { label: "Découvrir toute l'équipe", href: /financiale }
+    members: [anne-emmanuelle-bannier, ludovic-farnault, ophelie-rouet]
+    brand: financiale-gestion-privee
+    link: { label: "Découvrir toute l'équipe", href: /gestion-privee#equipe }
 
   - type: related
     eyebrow: "Expertises liées"
     title: "Une vision globale"
-    link: { label: "Toutes nos expertises", href: /nos-expertises }
+    link: { label: "Toutes nos expertises", href: /gestion-privee }
     items:
       - { title: "Gestion financière", text: "Allocation d'actifs, mandat de gestion, produits structurés — piloter vos actifs financiers avec rigueur et indépendance.", image: /images/jaxHO9Fn3ZfYeGHgjoqH2OfRqs.jpg, href: /gestion-financiere }
       - { title: "Family Office", text: "Pour les dirigeants dont le patrimoine dépasse le cadre de l'entreprise et nécessite une coordination globale.", image: /images/yN1OYgVx5PUP9Dtg1IDatab1NuU.jpg, href: /family-office }
@@ -82,6 +80,5 @@ blocks:
 
   - type: cta
     title: "Vos contrats actuels méritent peut-être mieux."
-    text: "Un expert courtage prend contact avec vous sous 48h pour un audit confidentiel de vos contrats existants, sans engagement."
     image: /images/UgyDNpcnPgePJ0zk2J7ZUjHI.jpg
-    cta: { label: "Demander mon diagnostic", href: /contact }
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

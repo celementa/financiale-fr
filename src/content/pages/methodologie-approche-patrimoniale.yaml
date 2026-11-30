@@ -64,16 +64,14 @@ blocks:
   - type: team
     eyebrow: "Notre équipe"
     title: "Votre patrimoine entre les mains d'experts confirmés."
-    members: [vincent-mallet, carole-mallet, anne-emmanuelle-bannier]
-    roles:
-      vincent-mallet: "Associé fondateur"
-      carole-mallet: "Associée"
-    link: { label: "Découvrir toute l'équipe", href: /financiale }
+    members: [anne-emmanuelle-bannier, ludovic-farnault, ophelie-rouet]
+    brand: financiale-gestion-privee
+    link: { label: "Découvrir toute l'équipe", href: /gestion-privee#equipe }
 
   - type: related
     eyebrow: "Expertises liées"
     title: "Une vision globale"
-    link: { label: "Toutes nos expertises", href: /nos-expertises }
+    link: { label: "Toutes nos expertises", href: /gestion-privee }
     items:
       - { title: "Aide juridique & fiscale", text: "La stratégie patrimoniale s'appuie sur une ingénierie juridique et fiscale rigoureuse — nos experts coordonnent les deux.", image: /images/UqDUeIjBKDRV5fvFsFtdRkY76w.jpg, href: /aide-juridique-fiscale }
       - { title: "Family Office", text: "Pour les dirigeants dont le patrimoine dépasse le cadre de l'entreprise et nécessite une coordination globale.", image: /images/yN1OYgVx5PUP9Dtg1IDatab1NuU.jpg, href: /family-office }
@@ -81,6 +79,5 @@ blocks:
 
   - type: cta
     title: "Votre patrimoine mérite une vision d'ensemble."
-    text: "Un expert Financiale prend contact avec vous sous 48h pour un premier audit confidentiel de votre situation, sans engagement."
     image: /images/UgyDNpcnPgePJ0zk2J7ZUjHI.jpg
-    cta: { label: "Demander mon diagnostic", href: /contact }
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

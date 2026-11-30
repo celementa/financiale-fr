@@ -1,0 +1,49 @@
+slug: le-groupe
+seo:
+  title: "Le Groupe Financiale — plus de 20 ans d'expertise patrimoniale"
+  description: "Le Groupe Financiale réunit des équipes riches de plus de 20 ans d'expertise patrimoniale, au service des dirigeants, sportifs, familles et expatriés."
+  image: /images/55Cp7fxSnVet8178VdmLYx82xQE.jpg
+# Le Groupe : histoire, valeurs, marques, trombinoscope complet.
+blocks:
+  - type: hero
+    variant: banner
+    image: /images/55Cp7fxSnVet8178VdmLYx82xQE.jpg
+    eyebrow: "Groupe Financiale"
+    title: "Chaque patrimoine a son histoire"
+    text: "Le Groupe Financiale réunit des équipes riches de plus de 20 ans d'expertise patrimoniale, au service des dirigeants, sportifs de haut niveau, familles et expatriés avec une approche sur mesure, en France comme à l'international."
+
+  - type: brandBanner
+
+  - type: story
+    eyebrow: "Notre histoire"
+    title: "Des expertises complémentaires, une vision commune"
+    paragraphs:
+      - "Le Groupe Financiale est né d'une idée simple : chaque situation patrimoniale appelle une réponse sur mesure."
+      - "Issu du rapprochement de plusieurs cabinets complémentaires, il réunit des équipes pluridisciplinaires couvrant le juridique, le fiscal, le financier, l'immobilier, la retraite et la prévoyance."
+      - "Chaque client dispose d'un interlocuteur dédié, qui centralise ses demandes et coordonne l'ensemble des expertises, en France comme à l'international."
+    link: { label: "Entrons en contact", href: /contact }
+    image: /images/i8vxRnwrYKb2hsfGMDjLOKaLrdc.jpg
+
+  - type: values
+    eyebrow: "Nos valeurs"
+    title: "Exigence, transparence, engagement."
+    text: "Trois principes fondateurs qui structurent chacune de nos décisions."
+    items:
+      - { title: "Exigence", text: "Chaque conseil repose sur une analyse approfondie de la situation patrimoniale, juridique et fiscale. Les solutions sont sélectionnées avec rigueur, au regard des objectifs de chacun." }
+      - { title: "Transparence", text: "Une relation fondée sur la confiance : les modes d'intervention et de rémunération sont clairement exposés dès le premier échange." }
+      - { title: "Engagement", text: "Un patrimoine évolue avec les projets de vie. L'adéquation des solutions est vérifiée dans la durée, et l'accompagnement s'adapte à chaque étape importante." }
+
+  - type: brands
+    eyebrow: "Nos marques"
+    title: "Les marques du groupe"
+    text: "Chaque marque apporte son expertise ; le groupe en assure la cohérence."
+
+  - type: teamDirectory
+    eyebrow: "Notre équipe"
+    title: "Les équipes du Groupe Financiale"
+    showLeaders: true
+
+  - type: cta
+    title: "Votre patrimoine mérite toute notre attention"
+    image: /images/QdRL6kHXc42e9QgQMdUc0Ss30w.jpg
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

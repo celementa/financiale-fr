@@ -3,12 +3,18 @@ seo:
   title: "Financiale Sport — Gestion de patrimoine des sportifs de haut niveau"
   description: "Financiale accompagne les sportifs de haut niveau à chaque étape, du premier contrat professionnel jusqu'à l'après-carrière."
   image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
+footer: [boetie]   # adresse Financiale uniquement
 blocks:
   - type: hero
     image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
     title: "Votre carrière a une durée.\nVotre patrimoine, non."
     text: "Financiale accompagne les sportifs de haut niveau à chaque étape, du premier contrat professionnel jusqu'à l'après-carrière. Une stratégie patrimoniale construite pour durer au-delà du sport."
     cta: { label: "Demander un diagnostic", href: /contact }
+
+  - type: brandIntro
+    eyebrow: "Financiale Sport"
+    brand: financiale-sport
+    showAddress: false
 
   - type: stats
     items:
@@ -93,8 +99,12 @@ blocks:
     author: "Lorik Cana - Ancien footballeur professionnel"
 
 
+  - type: teamDirectory
+    eyebrow: "Notre équipe"
+    title: "L'équipe Financiale Sport"
+    brand: financiale-sport
+
   - type: cta
     title: "Votre prochaine décision financière aura un impact sur votre après-carrière."
-    text: "Le diagnostic est gratuit, confidentiel et sans engagement. Un expert sport vous rappelle sous 48h."
     image: /images/vV0ha7DCjhfdzbq5hwm90MvLvdc.jpg
-    cta: { label: "Demander mon diagnostic", href: /contact }
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

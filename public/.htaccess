@@ -48,20 +48,20 @@ RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
 # --- Anciennes URL du site financiale.fr (CMS Flow) -> nouvelles pages ------
 RewriteRule ^index\.html$ / [R=301,L]
-RewriteRule ^financiale\.html$ /financiale [R=301,L]
+RewriteRule ^financiale\.html$ /le-groupe [R=301,L]
 RewriteRule ^contact\.html$ /contact [R=301,L]
 RewriteRule ^mentions-legales\.html$ /mentions-legales [R=301,L]
 RewriteRule ^myfinanciale\.html$ /contact [R=301,L]
 RewriteRule ^chef-d-entreprise\.html$ /accompagnement-dirigeant [R=301,L]
-RewriteRule ^profession_liberale\.html$ /nos-expertises [R=301,L]
-RewriteRule ^salarie\.html$ /nos-expertises [R=301,L]
+RewriteRule ^profession_liberale\.html$ /gestion-privee [R=301,L]
+RewriteRule ^salarie\.html$ /gestion-privee [R=301,L]
 RewriteRule ^retraite\.html$ /preparer-votre-retraite [R=301,L]
-RewriteRule ^catalogue/vos-besoins\.html$ /nos-expertises [R=301,L]
+RewriteRule ^catalogue/vos-besoins\.html$ /gestion-privee [R=301,L]
 RewriteRule ^catalogue/vos-besoins/anticiper-votre-transmission\.html$ /aide-juridique-fiscale [R=301,L]
 RewriteRule ^catalogue/vos-besoins/comment-generer-des-revenus-complementaires\.html$ /preparer-votre-retraite [R=301,L]
 RewriteRule ^catalogue/vos-besoins/comment-optimiser-sa-fiscalite\.html$ /aide-juridique-fiscale [R=301,L]
 RewriteRule ^catalogue/vos-besoins/proteger-vos-proches\.html$ /courtage-assurance [R=301,L]
-RewriteRule ^catalogue/nos-expertises\.html$ /nos-expertises [R=301,L]
+RewriteRule ^catalogue/nos-expertises\.html$ /gestion-privee [R=301,L]
 RewriteRule ^catalogue/nos-expertises/accompagnement-du-dirigeant-dentreprise\.html$ /accompagnement-dirigeant [R=301,L]
 RewriteRule ^catalogue/nos-expertises/aide-juridique-et-fiscale\.html$ /aide-juridique-fiscale [R=301,L]
 RewriteRule ^catalogue/nos-expertises/athlete-office\.html$ /sport [R=301,L]
@@ -71,6 +71,12 @@ RewriteRule ^catalogue/nos-expertises/investissements-immobiliers1\.html$ /inves
 RewriteRule ^catalogue/nos-expertises/family-office1\.html$ /family-office [R=301,L]
 RewriteRule ^catalogue/nos-expertises/preparer-votre-retraite\.html$ /preparer-votre-retraite [R=301,L]
 RewriteRule ^catalogue/nos-expertises/gestion-financiere1\.html$ /gestion-financiere [R=301,L]
+
+# --- Pages renommées (restructuration du 30/11/2026) -------------------------
+RewriteRule ^financiale$ /le-groupe [R=301,L]
+RewriteRule ^nos-expertises$ /gestion-privee [R=301,L]
+RewriteRule ^meyon$ /gestion-privee#meyon [R=301,L,NE]
+RewriteRule ^cma$ /family-office [R=301,L]
 
 # --- Anciennes URL accentuées de la préversion Framer -----------------------
 RewriteRule ^mentions-l(%C3%A9|é)gales$ /mentions-legales [R=301,L,NE]

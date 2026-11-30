@@ -1,0 +1,45 @@
+# MODÈLE DE PAGE MARQUE — ce fichier n'est pas publié (nom commençant par « _ »).
+# Pour une nouvelle marque :
+#   1. ajouter la marque dans src/data/brands.yaml (le bandeau et la page Le Groupe se mettent à jour) ;
+#   2. ajouter la marque aux personnes concernées dans src/data/team.yaml ;
+#   3. copier ce fichier en src/content/pages/<slug>.yaml, renseigner slug, textes et identifiant de marque.
+slug: nouvelle-marque
+seo:
+  title: "Nouvelle marque — Groupe Financiale"
+  description: "Présentation de la marque en une phrase (170 caractères maximum)."
+footer: [boetie]          # adresse(s) affichée(s) dans le pied de page : boetie, opera…
+blocks:
+  - type: hero
+    image: /images/zN3K2nlJ4cYjpOJYrvxMGaDJxg0.png
+    eyebrow: "Nouvelle marque"
+    title: "Titre principal de la page"
+    text: "Phrase d'introduction."
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }
+
+  # 1. La présentation (nom, logo, texte, adresse : depuis brands.yaml)
+  - type: brandIntro
+    eyebrow: "Notre marque"
+    brand: nouvelle-marque
+
+  # 2. Sa façon de travailler
+  - type: process
+    tone: dark
+    eyebrow: "Notre méthode"
+    title: "Une méthode claire, à chaque étape."
+    image: /images/9Nbr70lgAq2iWyT3ByPLmjB4QE.jpg
+    steps:
+      - { label: "1ère étape", title: "…", text: "…" }
+      - { label: "2ème étape", title: "…", text: "…" }
+      - { label: "3ème étape", title: "…", text: "…" }
+      - { label: "4ème étape", title: "…", text: "…" }
+
+  # 3. Son équipe (pré-filtrée sur la marque, mêmes filtres par pôle)
+  - type: teamDirectory
+    eyebrow: "Notre équipe"
+    title: "L'équipe"
+    brand: nouvelle-marque
+
+  - type: cta
+    title: "Votre patrimoine mérite toute notre attention"
+    image: /images/QdRL6kHXc42e9QgQMdUc0Ss30w.jpg
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

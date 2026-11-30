@@ -15,7 +15,10 @@ import Tabs from './blocks/Tabs.astro';
 import Carousel from './blocks/Carousel.astro';
 import Testimonial from './blocks/Testimonial.astro';
 import Team from './blocks/Team.astro';
-import TeamCarousel from './blocks/TeamCarousel.astro';
+import TeamDirectory from './blocks/TeamDirectory.astro';
+import BrandBannerBlock from './blocks/BrandBannerBlock.astro';
+import BrandIntro from './blocks/BrandIntro.astro';
+import Brands from './blocks/Brands.astro';
 import Features from './blocks/Features.astro';
 import Comparison from './blocks/Comparison.astro';
 import Story from './blocks/Story.astro';
@@ -27,7 +30,7 @@ const registry: Record<string, any> = {
   hero: Hero, about: About, pillars: Pillars, services: Services, sportTeaser: SportTeaser,
   process: Process, cta: Cta, stats: Stats, statsBanner: StatsBanner, context: Context,
   quote: Quote, tabs: Tabs, carousel: Carousel, testimonial: Testimonial, team: Team,
-  teamCarousel: TeamCarousel, features: Features, comparison: Comparison, story: Story,
+  teamDirectory: TeamDirectory, brandBanner: BrandBannerBlock, brandIntro: BrandIntro, brands: Brands, features: Features, comparison: Comparison, story: Story,
   values: Values, focus: Focus, related: Related,
 };
 const { blocks = [] } = Astro.props;

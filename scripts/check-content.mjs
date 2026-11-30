@@ -21,7 +21,7 @@ async function* walk(dir) {
   }
 }
 
-const pageFiles = await readdir(join(ROOT, 'src/content/pages'));
+const pageFiles = (await readdir(join(ROOT, 'src/content/pages'))).filter((f) => !f.startsWith('_'));
 const blogFiles = await readdir(join(ROOT, 'src/content/blog'));
 const routes = new Set(['/', '/contact', '/blog', '/mentions-legales']);
 for (const f of pageFiles) {

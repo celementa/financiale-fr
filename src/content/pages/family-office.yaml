@@ -3,12 +3,19 @@ seo:
   title: "Financiale Family Office — Gestion globale du patrimoine familial"
   description: "Financiale Family Office accompagne les familles et les dirigeants dans la gestion globale, la structuration et la transmission de leurs actifs."
   image: /images/yfxhyJyzb5PtOZ3qqeVCCBuhgfk.jpg
+footer: [opera]   # adresse CM&A uniquement
 blocks:
   - type: hero
     image: /images/yfxhyJyzb5PtOZ3qqeVCCBuhgfk.jpg
     title: "Votre patrimoine familial,\ncoordonné dans sa globalité."
     text: "Financiale Family Office accompagne les familles et les dirigeants dans la gestion globale, la structuration et la transmission de leurs actifs — avec la rigueur d'une banque privée et l'indépendance d'un cabinet conseil."
     cta: { label: "Demander un diagnostic", href: /contact }
+
+  # Présentation de CM&A (nom complet, adresse et téléphone depuis brands.yaml)
+  - type: brandIntro
+    eyebrow: "Notre family office"
+    brand: cma
+    title: "Capital Managers & Associés"
 
   - type: stats
     items:
@@ -90,8 +97,12 @@ blocks:
         values: ["Aucun lien capitalistique", "Honoraires transparents définis en amont", "Ensemble du marché", "Conseiller dédié, continuité garantie", "Chef d'orchestre de tous vos conseils"]
 
 
+  - type: teamDirectory
+    eyebrow: "Notre équipe"
+    title: "L'équipe CM&A"
+    brand: cma
+
   - type: cta
     title: "Votre patrimoine mérite une attention sans compromis."
-    text: "Un expert Family Office prend contact avec vous sous 48h pour un premier échange confidentiel, sans engagement."
     image: /images/lgjNODX5M7AxkW2yb8FUskI8g.jpg
-    cta: { label: "Demander mon diagnostic", href: /contact }
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

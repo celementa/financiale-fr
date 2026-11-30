@@ -1,15 +1,23 @@
-slug: nos-expertises
+slug: gestion-privee
 seo:
-  title: "Nos expertises — Financiale, gestion de patrimoine à Paris"
+  title: "Gestion privée — Financiale Gestion Privée et Meyon, Paris"
   description: "Neuf domaines d'expertise couvrant le spectre complet de la gestion de patrimoine pour les dirigeants, les familles et les situations les plus complexes."
   image: /images/zN3K2nlJ4cYjpOJYrvxMGaDJxg0.png
+footer: [boetie]   # adresse Financiale uniquement
 blocks:
   - type: hero
     image: /images/zN3K2nlJ4cYjpOJYrvxMGaDJxg0.png
-    eyebrow: "Nos expertises"
+    eyebrow: "Gestion privée"
     title: "L'intégralité de vos enjeux patrimoniaux. Une seule équipe."
     text: "Neuf domaines d'expertise couvrant le spectre complet de la gestion de patrimoine pour les dirigeants, les familles et les situations les plus complexes."
     cta: { label: "Demander un diagnostic", href: /contact }
+
+  # Présentation commune Financiale Gestion Privée + Meyon (ancre #meyon pour le bandeau des marques)
+  - type: brandIntro
+    eyebrow: "Nos marques"
+    brands: [financiale-gestion-privee, meyon]
+    title: "Une même offre de gestion privée"
+    text: "Financiale Gestion Privée et Meyon réunissent leurs équipes au sein d'une même offre : conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite et transmission, pour les dirigeants, les familles, les expatriés et les particuliers."
 
   - type: services
     tone: light
@@ -28,3 +36,23 @@ blocks:
       - { title: "Préparer votre retraite", text: "PER, assurance-vie, revenus complémentaires, structuration de patrimoine — nous anticipons avec vous la transition vers la retraite pour que votre niveau de vie soit préservé dans la durée.", image: /images/X5m65PTS6OPBDfXmfonixmif6E.jpg, href: /preparer-votre-retraite }
       - { title: "Gestion financière", text: "Allocation d'actifs, mandat de gestion, gestion conseillée, produits structurés — nous pilotons ou accompagnons la gestion de vos actifs financiers avec rigueur et indépendance.", image: /images/jaxHO9Fn3ZfYeGHgjoqH2OfRqs.jpg, href: /gestion-financiere }
 
+  - type: process
+    tone: dark
+    eyebrow: "Notre méthode"
+    title: "Une méthode claire, à chaque étape."
+    image: /images/9Nbr70lgAq2iWyT3ByPLmjB4QE.jpg
+    steps:
+      - { label: "1ère étape", title: "Audit global de votre situation", text: "Une analyse globale de votre patrimoine, privé comme professionnel : actifs, passifs, fiscalité, prévoyance et objectifs. Un état des lieux précis de votre situation." }
+      - { label: "2ème étape", title: "Architecture patrimoniale sur-mesure", text: "Une stratégie élaborée avec vous, en cohérence avec vos projets de vie : constitution de revenus, transmission, fiscalité. Chaque solution est pensée pour votre situation." }
+      - { label: "3ème étape", title: "Mise en œuvre", text: "La mise en œuvre des préconisations est assurée en coordination avec vos conseils habituels. Un seul point de contact, pour une exécution fluide et cohérente." }
+      - { label: "4ème étape", title: "Suivi continu", text: "Votre situation évolue, votre stratégie s'adapte. Reporting régulier, ajustements au fil du temps et accompagnement à chaque événement de vie important." }
+
+  - type: teamDirectory
+    eyebrow: "Notre équipe"
+    title: "L'équipe Financiale Gestion Privée"
+    brand: financiale-gestion-privee
+
+  - type: cta
+    title: "Votre patrimoine mérite toute notre attention"
+    image: /images/QdRL6kHXc42e9QgQMdUc0Ss30w.jpg
+    cta: { label: "Être rappelé par un conseiller sous 24h", href: /contact }

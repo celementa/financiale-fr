@@ -1,0 +1,42 @@
+---
+/** Présentation des marques du groupe (page Le Groupe), générée depuis src/data/brands.yaml. */
+import Img from '../Img.astro';
+import Arrow from '../Arrow.astro';
+import { brandList } from '../../lib/data';
+import { url } from '../../lib/url';
+const { eyebrow, title, text } = Astro.props;
+---
+<section class="section section--navy brands-grid">
+  <div class="container">
+    <div class="divider"><p class="eyebrow">{eyebrow}</p></div>
+    <div class="section-head">
+      <h2>{title}</h2>
+      {text && <p>{text}</p>}
+    </div>
+    <ul class="brands-grid__list">
+      {brandList.map((b) => (
+        <li class="reveal">
+          <a href={url(b.href)}>
+            {b.logo ? <Img src={b.logo} alt={b.name} sizes="200px" widths={[200, 400]} /> : <h3 class="h4">{b.name}</h3>}
+            {b.fullName && <p class="brands-grid__full">{b.fullName}</p>}
+            <p class="brands-grid__entity">{b.entity}</p>
+            <p class="brands-grid__desc">{b.description}</p>
+            <span class="brands-grid__more">Découvrir <Arrow size={14} /></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .brands-grid__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .brands-grid__list a { display: flex; flex-direction: column; height: 100%; padding: clamp(1.5rem, 2.5vw, 2rem); background: rgba(245,245,244,.04); border: 1px solid var(--line-light); transition: background .25s ease, border-color .25s ease; }
+  .brands-grid__list a:hover { background: rgba(245,245,244,.08); border-color: var(--gold); }
+  .brands-grid__full { font-size: .8125rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gold); margin: .5rem 0 0; }
+  .brands-grid__entity { font-size: .8125rem; color: var(--muted-light); margin: .75rem 0 1.25rem; }
+  .brands-grid__desc { font-size: var(--fs-small); line-height: 1.55; flex: 1; }
+  .brands-grid__more { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.5rem; color: var(--gold); font-weight: 500; font-size: var(--fs-small); }
+  @media (max-width: 1000px) { .brands-grid__list { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .brands-grid__list { grid-template-columns: 1fr; } }
+</style>
