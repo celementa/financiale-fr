@@ -70,6 +70,8 @@ jobs:
           '
           echo "smtp-config.php créé"
 
+      # Après l'envoi des pages, les fichiers de _astro qui ne servent plus (anciennes images, anciens CSS/JS)
+      # sont supprimés du serveur, ainsi que les pages renommées. Le reste du serveur n'est jamais supprimé.
       # Envoi FTP chiffré avec lftp (gère la réutilisation de session TLS exigée par cPanel,
       # que l'action FTP-Deploy-Action ne supporte pas : erreur « ECONNRESET (data socket) »).
       # - /_astro : fichiers à empreinte (nom unique par version) -> seuls les fichiers absents sont envoyés
@@ -89,5 +91,7 @@ jobs:
             set net:timeout 30; set net:max-retries 3; set net:reconnect-interval-base 5;
             open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER;
             mirror --reverse --only-missing --no-perms --parallel=4 --verbose=1 dist/_astro _astro;
-            mirror --reverse --no-perms --parallel=4 --verbose=1 --exclude ^_astro/ dist/ ./
+            mirror --reverse --no-perms --parallel=4 --verbose=1 --exclude ^_astro/ dist/ ./;
+            mirror --reverse --only-missing --delete --no-perms --verbose=1 dist/_astro _astro;
+            rm -f financiale.html nos-expertises.html
           "
