@@ -53,7 +53,7 @@ const w = widths ?? (sizes === '100vw' ? [640, 1280, 1920, 2400] : [400, 800, 12
       alt={alt}
       formats={['webp']}
       fallbackFormat={name.endsWith('.png') ? 'png' : 'jpg'}
-      widths={w.filter((x) => x <= mod.default.width).concat(w.some((x) => x <= mod.default.width) ? [] : [mod.default.width])}
+      widths={w.filter((x) => x < mod.default.width).concat(w.some((x) => x >= mod.default.width) ? [mod.default.width] : [])}
       sizes={sizes}
       quality={quality}
       class={cls}

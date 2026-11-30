@@ -27,7 +27,7 @@ const brandName = (id: string) => brands[id]?.name ?? id;
       <ul class="directory__leaders">
         {top.map((m) => (
           <li class="reveal">
-            <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 60vw, 320px" widths={[320, 640]} /></div>
+            <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 60vw, 320px" widths={[320, 640]} quality={88} /></div>
             <h3 class="h4">{m.name}</h3>
             <p class="directory__role">{m.role}</p>
             {m.specialty && <p class="directory__spec">{m.specialty}</p>}
@@ -46,7 +46,7 @@ const brandName = (id: string) => brands[id]?.name ?? id;
     <ul class="directory__grid" id={uid}>
       {cards.map((m) => (
         <li data-pole={m.pole}>
-          <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 45vw, 240px" widths={[240, 480]} /></div>
+          <div class="directory__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 45vw, 240px" widths={[240, 480]} quality={88} /></div>
           <h3 class="h5">{m.name}</h3>
           {m.role && <p class="directory__role">{m.role}</p>}
           {m.specialty && <p class="directory__spec">{m.specialty}</p>}

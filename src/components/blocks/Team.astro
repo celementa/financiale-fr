@@ -13,7 +13,7 @@ const list = resolve(members, roles, brand);
     <ul class:list={['team__grid', list.length > 3 && 'team__grid--4']}>
       {list.map((m) => (
         <li class="reveal">
-          <div class="team__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 70vw, 400px" widths={[320, 480, 800]} /></div>
+          <div class="team__photo"><Img src={m.photo} alt={m.name} sizes="(max-width: 760px) 70vw, 400px" widths={[320, 480, 800]} quality={88} /></div>
           <h3 class="h5">{m.name}</h3>
           <p class="team__role">{m.role}</p>
           {m.specialty && <p class="team__spec">{m.specialty}</p>}
