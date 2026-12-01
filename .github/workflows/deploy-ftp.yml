@@ -64,7 +64,7 @@ jobs:
           node -e '
             const e = process.env;
             const cfg = { host: e.SMTP_HOST, port: Number(e.SMTP_PORT || 587), secure: e.SMTP_SECURE || "tls",
-              user: e.SMTP_USER, pass: e.SMTP_PASS, from: e.SMTP_FROM || e.SMTP_USER, to: e.SMTP_TO || "contact@financiale.fr" };
+              user: e.SMTP_USER, pass: e.SMTP_PASS, from: e.SMTP_FROM || e.SMTP_USER, to: e.SMTP_TO || "info@financiale.fr" };
             const b64 = Buffer.from(JSON.stringify(cfg)).toString("base64");
             require("fs").writeFileSync("dist/api/smtp-config.php", `<?php return json_decode(base64_decode("${b64}"), true);\n`);
           '

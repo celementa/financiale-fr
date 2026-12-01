@@ -14,7 +14,7 @@ const {
   PORT = '3000',
   SMTP_HOST, SMTP_PORT = '587', SMTP_USER, SMTP_PASS, SMTP_SECURE = 'false',
   MAIL_FROM = 'Site Financiale <no-reply@financiale.fr>',
-  MAIL_TO = 'contact@financiale.fr',
+  MAIL_TO = 'info@financiale.fr',
   ALLOWED_ORIGIN = 'https://www.financiale.fr',
 } = process.env;
 

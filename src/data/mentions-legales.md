@@ -19,12 +19,12 @@ Siège social : 62, rue La Boétie – 75008 Paris<br>
 Immatriculée au RCS de Paris sous le numéro 994 106 250<br>
 Président : Vincent Mallet – Directrice générale : Carole Mallet<br>
 MEKOR est une société holding et ne dispose d'aucun agrément ou statut réglementé : les activités de conseil et d'intermédiation sont exercées par les sociétés du groupe présentées à la section 5.<br>
-Téléphone : 01 45 25 29 69 – E-mail : contact@financiale.fr
+Téléphone : 01 45 25 29 69 – E-mail : info@financiale.fr
 
 ## 2. Directeur de la publication
 
 Vincent Mallet, en qualité de Président du Groupe Financiale.<br>
-Contact : 62, rue La Boétie – 75008 Paris – 01 45 25 29 69 – contact@financiale.fr
+Contact : 62, rue La Boétie – 75008 Paris – 01 45 25 29 69 – info@financiale.fr
 
 ## 3. Hébergeur
 

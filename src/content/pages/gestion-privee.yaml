@@ -7,7 +7,6 @@ footer: [boetie]   # adresse Financiale uniquement
 blocks:
   - type: hero
     image: /images/zN3K2nlJ4cYjpOJYrvxMGaDJxg0.png
-    eyebrow: "Gestion privée"
     title: "Une vision globale de votre patrimoine.\nDes réponses sur mesure."
     text: "Sept domaines d'expertise couvrant le spectre complet de la gestion de patrimoine pour les dirigeants, les familles et les situations les plus complexes."
     cta: { label: "Demander à être contacté", href: /contact }
@@ -20,10 +19,9 @@ blocks:
 
   - type: services
     tone: dark
-    eyebrow: "Ce qu'on vous propose"
-    title: "Nos expertises."
+    eyebrow: "Nos expertises"
+    title: "L'intégralité de vos enjeux patrimoniaux."
     text: "Chaque expertise est portée par des conseillers spécialisés, coordonnés pour traiter votre situation dans sa globalité."
-    asideImage: /images/OGB7YSYc43R2h0mY3dL0JKgU4.jpg
     items:
       - { title: "Accompagnement du dirigeant d'entreprise", text: "Rémunération, holding, cession, transmission — les enjeux patrimoniaux d'un dirigeant sont indissociables de son entreprise. Nous construisons une stratégie qui couvre les deux.", image: /images/fEezyjgsNZp0tpLc5LsV67mDrzc.jpg }
       - { title: "Aide juridique et fiscale", text: "Optimisation fiscale, structuration juridique, ingénierie patrimoniale — nos experts coordonnent les dimensions légales et fiscales de votre patrimoine.", image: /images/zvgVs1u7HU5QjtbOBagQmyo3JM.jpg }

@@ -10,7 +10,7 @@
  * Compatible PHP 7.4 et plus récent.
  */
 
-const MAIL_TO   = 'contact@financiale.fr';            // destinataire des demandes
+const MAIL_TO   = 'info@financiale.fr';            // destinataire des demandes
 const MAIL_FROM = 'gestion@financiale-corporate.fr';  // doit être une adresse du domaine hébergé
 const ALLOWED_HOSTS = ['www.financiale-corporate.fr', 'financiale-corporate.fr', 'www.financiale.fr', 'financiale.fr'];
 
@@ -21,7 +21,7 @@ const ALLOWED_HOSTS = ['www.financiale-corporate.fr', 'financiale-corporate.fr',
  *   <?php return [
  *     'host' => 'smtp.exemple.fr', 'port' => 587, 'secure' => 'tls',   // 'tls' (587) ou 'ssl' (465)
  *     'user' => 'adresse@domaine.fr', 'pass' => 'mot-de-passe',
- *     'from' => 'adresse@domaine.fr', 'to' => 'contact@financiale.fr',
+ *     'from' => 'adresse@domaine.fr', 'to' => 'info@financiale.fr',
  *   ];
  *
  * Sans ce fichier, la fonction mail() de l'hébergeur est utilisée (moins fiable : souvent classée en spam).

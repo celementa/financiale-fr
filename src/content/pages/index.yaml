@@ -6,10 +6,9 @@ seo:
 # Accueil : page courte qui oriente (hero, bandeau des marques, 3 activités, chiffres clés, rappel).
 blocks:
   - type: hero
-    variant: home
     image: /images/gosStDyb5LM9rgOPrmjzkkPUuE.jpg
-    title: "L’expertise patrimoniale au\nservice de votre patrimoine."
-    text: "Groupe Financiale est l’union de plusieurs expertises au service des patrimoines les plus exigeants : dirigeants, expatriés, familles, sportifs de haut niveau."
+    title: "L’expertise patrimoniale au service de votre patrimoine."
+    text: "Le Groupe Financiale est l’union de plusieurs expertises au service des patrimoines les plus exigeants : dirigeants, expatriés, familles, sportifs de haut niveau."
 
   - type: brandBanner
 
@@ -22,16 +21,16 @@ blocks:
         image: /images/m7qgHvRe74ozAVq0FE7mkjnghI.jpg
         href: /gestion-privee
         brands: [financiale-gestion-privee, meyon]
-      - title: "Sport"
-        text: "Carrières courtes, revenus élevés et irréguliers, exposition médiatique : les sportifs de haut niveau ont des enjeux patrimoniaux spécifiques. Structurer, protéger, anticiper : un accompagnement pensé pour eux."
-        image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
-        href: /sport
-        brands: [financiale-sport]
       - title: "Family Office"
         text: "Patrimoine diversifié, plusieurs générations, de nombreux interlocuteurs : les familles ont besoin d'un point d'entrée unique. Coordonner, suivre, transmettre : un accompagnement pensé pour la durée."
         image: /images/yN1OYgVx5PUP9Dtg1IDatab1NuU.jpg
         href: /family-office
         brands: [cma]
+      - title: "Sport"
+        text: "Carrières courtes, revenus élevés et irréguliers, exposition médiatique : les sportifs de haut niveau ont des enjeux patrimoniaux spécifiques. Structurer, protéger, anticiper : un accompagnement pensé pour eux."
+        image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
+        href: /sport
+        brands: [financiale-sport]
 
   # Chiffres clés sous les cartes (validé par le client le 01/12)
   - type: stats
