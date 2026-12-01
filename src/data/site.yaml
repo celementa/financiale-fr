@@ -26,7 +26,7 @@ nav:
 navCta: { label: "Contact", href: /contact }
 
 footer:
-  tagline: "Votre patrimoine mérite une attention sans compromis."
+  tagline: ""   # phrase à droite du menu (retirée à la demande du client, 01/12)
   columns:
     - title: "Menu"
       links:
@@ -36,15 +36,6 @@ footer:
         - { label: "Family Office", href: /family-office }
         - { label: "Sport", href: /sport }
         - { label: "Blog", href: /blog }
-    - title: "Expertises"
-      links:
-        - { label: "Accompagnement du dirigeant", href: /accompagnement-dirigeant }
-        - { label: "Aide juridique & fiscale", href: /aide-juridique-fiscale }
-        - { label: "Courtage d'assurance", href: /courtage-assurance }
-        - { label: "Méthodologie & approche patrimoniale", href: /methodologie-approche-patrimoniale }
-        - { label: "Investissements immobiliers", href: /investissements-immobiliers }
-        - { label: "Préparer votre retraite", href: /preparer-votre-retraite }
-        - { label: "Gestion financière", href: /gestion-financiere }
     - title: "Support"
       links:
         - { label: "Contact", href: /contact }

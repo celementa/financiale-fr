@@ -3,7 +3,7 @@
 #
 # Chaque personne a une ou plusieurs appartenances (memberships), une par marque :
 #   brand     : identifiant de la marque (src/data/brands.yaml), ou « groupe » pour la direction du groupe
-#   pole      : direction | experts | operations | conformite  (filtres du trombinoscope)
+#   pole      : direction | experts | operations  (filtres du trombinoscope)
 #   role      : fonction affichée sur la page de cette marque
 #   specialty : spécialité (facultative)
 # L'ordre d'affichage suit les pôles, puis les associés, puis l'ordre de ce fichier.
@@ -13,17 +13,18 @@ _poles:
   direction: "Direction générale"
   experts: "Experts"
   operations: "Fonctions opérationnelles"
-  conformite: "Conformité"
 
 # --- Direction du groupe (en tête de la page Le Groupe uniquement) ---------------
 vincent-mallet:
   name: "Vincent Mallet"
   photo: /images/team-vincent-mallet.jpg
+  email: vincent@financiale.fr
   memberships:
     - { brand: groupe, role: "Président", specialty: "Spécialisé en marchés financiers, droit civil et sportif" }
 carole-mallet:
   name: "Carole Mallet"
   photo: /images/team-carole-mallet.jpg
+  email: carole@financiale.fr
   memberships:
     - { brand: groupe, role: "Directrice générale", specialty: "Spécialisée en droit fiscal" }
 
@@ -83,9 +84,9 @@ nathalie-fitoussi:
   photo: /images/team-nathalie-fitoussi.jpg
   email: nathalie@financiale.fr
   memberships:
-    - { brand: cma, pole: conformite, role: "Responsable conformité" }
-    - { brand: financiale-gestion-privee, pole: conformite, role: "Responsable conformité" }
-    - { brand: financiale-sport, pole: conformite, role: "Responsable conformité" }
+    - { brand: cma, pole: operations, role: "Responsable conformité" }
+    - { brand: financiale-gestion-privee, pole: operations, role: "Responsable conformité" }
+    - { brand: financiale-sport, pole: operations, role: "Responsable conformité" }
 
 # --- Financiale Gestion Privée (et Meyon) -----------------------------------------
 anne-emmanuelle-bannier:

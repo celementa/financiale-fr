@@ -21,7 +21,6 @@ blocks:
       - "Le Groupe Financiale est né d'une idée simple : chaque situation patrimoniale appelle une réponse sur mesure."
       - "Issu du rapprochement de plusieurs cabinets complémentaires, il réunit des équipes pluridisciplinaires couvrant le juridique, le fiscal, le financier, l'immobilier, la retraite et la prévoyance."
       - "Chaque client dispose d'un interlocuteur dédié, qui centralise ses demandes et coordonne l'ensemble des expertises, en France comme à l'international."
-    link: { label: "Entrons en contact", href: /contact }
     image: /images/i8vxRnwrYKb2hsfGMDjLOKaLrdc.jpg
 
   - type: values
@@ -36,7 +35,8 @@ blocks:
   - type: brands
     eyebrow: "Nos marques"
     title: "Les marques du groupe"
-    text: "Chaque marque apporte son expertise ; le groupe en assure la cohérence."
+    # Ordre des cartes (Meyon apparaît avec Financiale Gestion Privée, logo plus petit)
+    order: [financiale-gestion-privee, financiale-sport, cma]
 
   - type: teamDirectory
     eyebrow: "Notre équipe"

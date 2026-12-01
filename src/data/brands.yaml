@@ -15,17 +15,20 @@ financiale-gestion-privee:
   entity: "Financiale Gestion Privée (SARL)"
   logo: /images/logo-financiale-gestion-privee.png
   logoLight: /images/logo-financiale-gestion-privee-blanc.png   # version blanche (sur photo ou fond sombre)
+  cardScale: 1.4   # taille sur les cartes de l'accueil (aligné visuellement sur « Financiale | Sport »)
   description: "Conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite et transmission, pour les dirigeants, les familles, les expatriés et les particuliers."
   addressKey: boetie
 
 meyon:
   name: "Meyon"
-  bannerLabel: "MEYON"
+  bannerLabel: "MEYON ULTIM PARIS"
   href: /gestion-privee#meyon
   entity: "Marque de Financiale Gestion Privée"
   logo: /images/logo-meyon.png
   logoLight: /images/logo-meyon-blanc.png   # version blanche (sur photo ou fond sombre)
   logoScale: 0.7   # taille du logo par rapport aux autres marques (1 = normal) — réduit à la demande du client (01/12)
+  cardScale: 0.6   # taille sur les cartes de l'accueil
+  parent: financiale-gestion-privee   # marque secondaire : présentée avec Financiale Gestion Privée (logo plus petit), pas de carte propre
   description: "Meyon a rejoint Financiale Gestion Privée : ses clients bénéficient de la même offre de gestion privée et du même accompagnement."
   addressKey: boetie
 
@@ -42,7 +45,7 @@ financiale-sport:
 cma:
   name: "CM&A"
   fullName: "Capital Managers & Associés"
-  bannerLabel: "CM&A"
+  bannerLabel: "CAPITAL MANAGERS & ASSOCIÉS"
   href: /family-office
   entity: "Capital Managers & Associés (SAS)"
   logo: /images/logo-cma.png

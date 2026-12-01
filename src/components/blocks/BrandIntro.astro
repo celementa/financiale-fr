@@ -20,7 +20,6 @@ const addr = items[0] ? addresses[items[0].addressKey] : undefined;
         {items.map((b) => (
           <div class="brand-intro__name" id={b.id === 'meyon' ? 'meyon' : undefined} style={`--logo-s:${b.logoScale ?? 1}`}>
             {b.logo ? <Img src={b.logo} alt={b.name} sizes="240px" widths={[240, 480]} class="brand-intro__logo" /> : <p class="brand-intro__wordmark">{b.name}</p>}
-            {b.fullName && <p class="brand-intro__full">{b.fullName}</p>}
           </div>
         ))}
       </div>

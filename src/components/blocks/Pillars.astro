@@ -24,7 +24,7 @@ const cardLogos = (it: any) => (it.brands ?? []).map((id: string) => brands[id])
             {logo && <div class="card__logo"><Img src={logo} alt="" sizes="120px" widths={[120, 240]} /></div>}
             {cardLogos(it).length > 0 && (
               <div class="card__brands">
-                {cardLogos(it).map((b: any) => <span class="card__brand" style={`--logo-s:${b.logoScale ?? 1}`}><Img src={b.logoLight} alt={b.name} sizes="230px" widths={[230, 460]} /></span>)}
+                {cardLogos(it).map((b: any) => <span class="card__brand" style={`--logo-s:${b.cardScale ?? b.logoScale ?? 1}`}><Img src={b.logoLight} alt={b.name} sizes="230px" widths={[230, 460]} /></span>)}
               </div>
             )}
             <div class="card__body">

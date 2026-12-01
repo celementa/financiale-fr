@@ -1,37 +1,59 @@
 ---
 import { url } from '../../lib/url';
-/** Liste d'expertises en lignes (vignette, titre, texte, flèche).
- *  tone: "dark" (fond bleu, défaut) | "light" */
+/** Liste d'expertises en lignes (vignette, titre, texte, flèche si lien).
+ *  tone: "dark" (fond bleu, défaut) | "light"
+ *  lead: { title, text, image } : introduction en deux colonnes au-dessus de la liste (bloc Financiale Sport)
+ *  listTitle : titre de la liste (ex. « Nos expertises ») ; numbered : numérotation 01, 02…
+ *  ctaBottom : bouton sous la liste ; un élément sans `href` s'affiche sans lien. */
 import Img from '../Img.astro';
 import Arrow from '../Arrow.astro';
 import Button from '../Button.astro';
-const { eyebrow, title, text, cta, items = [], tone = 'dark', asideImage } = Astro.props;
+const { eyebrow, title, text, cta, items = [], tone = 'dark', asideImage, lead, listTitle, numbered = false, ctaBottom } = Astro.props;
 ---
 <section class:list={['section services', tone === 'dark' ? 'section--navy' : 'section--paper', `services--${tone}`]}>
   <div class="container">
-    <div class="divider"><p class="eyebrow">{eyebrow}</p></div>
-    <div class="services__head">
-      <div>
-        <h2>{title}</h2>
-        {text && <p class="services__intro">{text}</p>}
-        {cta && <Button href={cta.href} label={cta.label} variant="light" />}
+    {eyebrow && <div class="divider"><p class="eyebrow">{eyebrow}</p></div>}
+    {lead && (
+      <div class="services__lead">
+        <div>
+          <h2>{lead.title}</h2>
+          {lead.text && <p class="services__lead-text">{lead.text}</p>}
+        </div>
+        {lead.image && <div class="media services__lead-img"><Img src={lead.image} alt="" sizes="(max-width: 760px) 100vw, 40vw" widths={[480, 960]} /></div>}
       </div>
-      {asideImage && <div class="media services__aside"><Img src={asideImage} alt="" sizes="260px" widths={[260, 520]} /></div>}
-    </div>
+    )}
+    {title && (
+      <div class="services__head">
+        <div>
+          <h2>{title}</h2>
+          {text && <p class="services__intro">{text}</p>}
+          {cta && <Button href={cta.href} label={cta.label} variant="light" />}
+        </div>
+        {asideImage && <div class="media services__aside"><Img src={asideImage} alt="" sizes="260px" widths={[260, 520]} /></div>}
+      </div>
+    )}
+    {listTitle && <h3 class="services__list-title">{listTitle}</h3>}
     <ul class="services__list">
-      {items.map((it: any) => (
+      {items.map((it: any, i: number) => (
         <li class="reveal">
-          <a href={url(it.href)} class="row">
-            <div class="media row__thumb"><Img src={it.image} alt="" sizes="180px" widths={[180, 360]} /></div>
-            <div>
-              <h3 class="row__title">{it.title}</h3>
-              <p class="row__text">{it.text}</p>
-            </div>
-            <span class="row__arrow"><Arrow size={18} /></span>
-          </a>
+          {(() => {
+            const inner = (
+              <Fragment>
+                <div class="media row__thumb"><Img src={it.image} alt="" sizes="180px" widths={[180, 360]} /></div>
+                <div>
+                  {numbered && <p class="row__num">{String(i + 1).padStart(2, '0')}</p>}
+                  <h3 class="row__title">{it.title}</h3>
+                  {it.text && <p class="row__text">{it.text}</p>}
+                </div>
+                <span class="row__arrow">{it.href && <Arrow size={18} />}</span>
+              </Fragment>
+            );
+            return it.href ? <a href={url(it.href)} class="row">{inner}</a> : <div class="row row--static">{inner}</div>;
+          })()}
         </li>
       ))}
     </ul>
+    {ctaBottom && <div class="services__bottom"><Button href={ctaBottom.href} label={ctaBottom.label} variant="light" /></div>}
   </div>
 </section>
 
@@ -40,6 +62,14 @@ const { eyebrow, title, text, cta, items = [], tone = 'dark', asideImage } = Ast
   .services__intro { max-width: 34rem; margin: 2rem 0 2.25rem; font-size: var(--fs-small); }
   .services__aside { width: 254px; aspect-ratio: 254 / 350; flex: none; }
   .services__list { list-style: none; margin: 0; padding: 0; }
+  .services__lead { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; margin-bottom: clamp(3.5rem, 7vw, 6rem); }
+  .services__lead-text { margin-top: 1.75rem; font-size: var(--fs-small); max-width: 34rem; }
+  .services__lead-img { aspect-ratio: 4 / 3.4; }
+  .services__list-title { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem); padding-bottom: 1.5rem; border-bottom: 1px solid var(--line-light); margin: 0; }
+  .services--light .services__list-title { border-color: var(--line-dark); }
+  .row__num { font-size: .75rem; letter-spacing: .08em; color: var(--gold); margin-bottom: .5rem; }
+  .services--light .row__num { color: var(--bronze); }
+  .services__bottom { margin-top: 2.5rem; }
   .row {
     display: grid; grid-template-columns: 180px 1fr auto; gap: 1.5rem 2rem; align-items: center;
     padding: 2.25rem 0; border-bottom: 1px solid var(--line-light);
@@ -49,11 +79,12 @@ const { eyebrow, title, text, cta, items = [], tone = 'dark', asideImage } = Ast
   .row__title { font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem); margin-bottom: .6rem; }
   .row__text { font-size: var(--fs-small); max-width: 46rem; opacity: .85; }
   .row__arrow { transition: transform .25s ease; }
-  .row:hover .row__arrow { transform: translateX(6px); }
-  .row:hover .row__title { color: var(--gold); }
-  .services--light .row:hover .row__title { color: var(--bronze); }
+  a.row:hover .row__arrow { transform: translateX(6px); }
+  a.row:hover .row__title { color: var(--gold); }
+  .services--light a.row:hover .row__title { color: var(--bronze); }
   @media (max-width: 760px) {
     .services__aside { display: none; }
+    .services__lead { grid-template-columns: 1fr; }
     .row { grid-template-columns: 1fr auto; }
     .row__thumb { grid-column: 1 / -1; width: 180px; }
   }

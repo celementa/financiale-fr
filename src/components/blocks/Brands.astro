@@ -4,22 +4,29 @@ import Img from '../Img.astro';
 import Arrow from '../Arrow.astro';
 import { brandList } from '../../lib/data';
 import { url } from '../../lib/url';
-const { eyebrow, title, text } = Astro.props;
+// order : ordre des cartes (identifiants de brands.yaml). Une marque avec `parent` n'a pas de carte :
+// son logo s'affiche en plus petit à côté de celui de la marque parente.
+const { eyebrow, title, text, order } = Astro.props;
+const cards = (order ? order.map((id: string) => brandList.find((b: any) => b.id === id)).filter(Boolean) : brandList).filter((b: any) => !b.parent);
+const children = (id: string) => brandList.filter((b: any) => b.parent === id && b.logo);
 ---
 <section class="section section--navy brands-grid">
   <div class="container">
-    <div class="divider"><p class="eyebrow">{eyebrow}</p></div>
+    {eyebrow && <div class="divider"><p class="eyebrow">{eyebrow}</p></div>}
     <div class="section-head">
       <h2>{title}</h2>
       {text && <p>{text}</p>}
     </div>
-    <ul class="brands-grid__list">
-      {brandList.map((b) => (
+    <ul class="brands-grid__list" style={`--cols:${cards.length}`}>
+      {cards.map((b: any) => (
         <li class="reveal">
           <a href={url(b.href)}>
-            {b.logo ? <h3 class="brands-grid__logo" style={`--logo-s:${b.logoScale ?? 1}`}><Img src={b.logo} alt={b.name} sizes="200px" widths={[200, 400]} /></h3> : <h3 class="h4">{b.name}</h3>}
-            {b.fullName && <p class="brands-grid__full">{b.fullName}</p>}
-            <p class="brands-grid__entity">{b.entity}</p>
+            {b.logo ? (
+              <h3 class="brands-grid__logo">
+                <Img src={b.logo} alt={b.name} sizes="200px" widths={[200, 400]} />
+                {children(b.id).map((c: any) => <Img src={c.logo} alt={c.name} sizes="100px" widths={[100, 200]} class="brands-grid__child" />)}
+              </h3>
+            ) : <h3 class="h4">{b.name}</h3>}
             <p class="brands-grid__desc">{b.description}</p>
             <span class="brands-grid__more">Découvrir <Arrow size={14} /></span>
           </a>
@@ -30,10 +37,12 @@ const { eyebrow, title, text } = Astro.props;
 </section>
 
 <style>
-  .brands-grid__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .brands-grid__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 1rem; }
   .brands-grid__list a { display: flex; flex-direction: column; height: 100%; padding: clamp(1.5rem, 2.5vw, 2rem); background: rgba(245,245,244,.04); border: 1px solid var(--line-light); transition: background .25s ease, border-color .25s ease; }
   .brands-grid__list a:hover { background: rgba(245,245,244,.08); border-color: var(--gold); }
   .brands-grid__logo { margin: 0; background: #fff; height: 84px; display: flex; align-items: center; justify-content: center; padding: 1rem 1.25rem; }
+  .brands-grid__logo { gap: 1.25rem; }
+  .brands-grid__logo :global(.brands-grid__child) { max-height: 26px !important; padding-left: 1.25rem; border-left: 1px solid #e3e1dc; }
   .brands-grid__logo :global(img) { max-height: calc(48px * var(--logo-s, 1)); max-width: 100%; width: auto; height: auto; object-fit: contain; }
   .brands-grid__full { font-size: .8125rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gold); margin: .5rem 0 0; }
   .brands-grid__entity { font-size: .8125rem; color: var(--muted-light); margin: .75rem 0 1.25rem; }

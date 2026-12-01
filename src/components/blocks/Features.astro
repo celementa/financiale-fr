@@ -4,7 +4,7 @@ const { eyebrow, title, text, items = [] } = Astro.props;
 ---
 <section class="section section--white features">
   <div class="container">
-    <div class="divider"><p class="eyebrow">{eyebrow}</p></div>
+    <div class="divider">{eyebrow && <p class="eyebrow">{eyebrow}</p>}</div>
     <div class="section-head">
       <h2 class="features__title">{title}</h2>
       {text && <p>{text}</p>}

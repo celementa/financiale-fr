@@ -31,6 +31,7 @@ const brandName = (id: string) => brands[id]?.name ?? id;
             <h3 class="h4">{m.name}</h3>
             <p class="directory__role">{m.role}</p>
             {m.specialty && <p class="directory__spec">{m.specialty}</p>}
+            {m.email && <a class="directory__email" href={`mailto:${m.email}`} set:html={obfuscate(m.email)} />}
           </li>
         ))}
       </ul>

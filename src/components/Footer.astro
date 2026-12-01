@@ -27,7 +27,7 @@ const year = new Date().getFullYear();
         ))}
       </nav>
       <div class="site-footer__aside">
-        <p class="site-footer__tagline">{f.tagline}</p>
+        {f.tagline && <p class="site-footer__tagline">{f.tagline}</p>}
         {social.length > 0 && (
           <ul class="site-footer__social">
             {social.map(([name, url]) => (
