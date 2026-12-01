@@ -8,7 +8,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
 <header class="site-header" data-header>
   <div class="container site-header__inner">
     <a href={url('/')} class:list={['site-header__logo', !site.logo && 'site-header__logo--text']} aria-label="Groupe Financiale — accueil">
-      {site.logo ? <Img src={site.logo} alt="Groupe Financiale" eager /> : <span class="wordmark"><small>Groupe</small>Financiale</span>}
+      {site.logo ? <Img src={site.logo} alt="Groupe Financiale" eager /> : <span class="wordmark"><span>Groupe</span><span class="wordmark__2">Financiale</span></span>}
     </a>
 
     <nav class="site-nav" aria-label="Navigation principale" id="site-nav">
@@ -43,8 +43,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
   .site-header__logo { width: 105px; flex: none; }
   .site-header__logo :global(img) { width: 105px; height: auto; }
   .site-header__logo--text { width: auto; }
-  .wordmark { display: flex; flex-direction: column; font-family: var(--font-display); font-size: 1.5rem; line-height: 1; letter-spacing: .01em; color: var(--navy); }
-  .wordmark small { font-family: var(--font-body, inherit); font-size: .625rem; letter-spacing: .28em; text-transform: uppercase; color: var(--bronze); margin-bottom: .3rem; }
+  .wordmark { display: flex; flex-direction: column; font-family: 'Urbanist', var(--font-body); font-weight: 500; font-size: 1.45rem; line-height: 1.02; letter-spacing: -0.01em; color: var(--navy); }
+  .wordmark__2 { padding-left: 1.05em; }
   .site-nav ul { display: flex; gap: 2.25rem; list-style: none; margin: 0; padding: 0; }
   .site-nav a { font-size: 1.0625rem; font-weight: 500; position: relative; }
   .site-nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: 4px; }

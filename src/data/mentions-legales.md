@@ -65,11 +65,11 @@ Président : Vincent Mallet – Directrice générale : Christine Leroy
 
 Capital Managers & Associés est immatriculée à l'ORIAS sous le numéro **10057521**, au titre des activités suivantes :
 
-- **Conseiller en investissements financiers (CIF)**, adhérent de la CNCGP sous le n° <mark class="a-valider">[numéro d'adhérent CNCGP à confirmer]</mark>, association agréée par l'Autorité des Marchés Financiers (AMF).
+- **Conseiller en investissements financiers (CIF)**, adhérent de la CNCGP sous le n° A321500, association agréée par l'Autorité des Marchés Financiers (AMF).
 - **Courtier en assurance (COA)**.
 - **Courtier en opérations de banque et en services de paiement (COBSP)**.
 
-**Assurance de responsabilité civile professionnelle et garantie financière** : <mark class="a-valider">[assureur, adresse, n° de contrat à confirmer]</mark>.
+**Assurance de responsabilité civile professionnelle et garantie financière** : police groupe MMA n° 112.786.342 ; protection juridique Covea n° 4.970.230 (client n° 228138), souscrites par l'intermédiaire du courtier BDJ – LSN Assurances, 39 rue Mstislav Rostropovitch – 75017 Paris.
 
 ## 6. Traitement des réclamations et médiation
 
@@ -77,7 +77,7 @@ Pour toute réclamation, le client peut s'adresser à son conseiller habituel ou
 
 - Par courrier : Financiale Gestion Privée – Service réclamations – 62, rue La Boétie – 75008 Paris, ou Capital Managers & Associés – Service réclamations – 17, avenue de l'Opéra – 75001 Paris
 - Par e-mail : partenaires@financiale.fr
-- Responsable du traitement des réclamations : Carole Mallet <mark class="a-valider">(à confirmer pour CM&A)</mark>
+- Responsable du traitement des réclamations : Carole Mallet pour Financiale Gestion Privée ; Sylvie Brien pour Capital Managers & Associés
 
 Le cabinet s'engage à accuser réception de la réclamation dans un délai de 10 jours ouvrables maximum à compter de sa réception (sauf si la réponse est apportée dans ce délai) et à y répondre dans un délai de 2 mois maximum à compter de sa réception.
 

@@ -41,6 +41,9 @@
   --header-h: 4.5rem;
 }
 
+/* Police du nom « Groupe Financiale » (en-tête et pied de page) */
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/urbanist-latin-500-normal.woff2') format('woff2'); }
+
 /* --------------------------------------------------------------- Base ---- */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
