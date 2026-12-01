@@ -24,7 +24,7 @@ const cardLogos = (it: any) => (it.brands ?? []).map((id: string) => brands[id])
             {logo && <div class="card__logo"><Img src={logo} alt="" sizes="120px" widths={[120, 240]} /></div>}
             {cardLogos(it).length > 0 && (
               <div class="card__brands">
-                {cardLogos(it).map((b: any) => <Img src={b.logoLight} alt={b.name} sizes="230px" widths={[230, 460]} />)}
+                {cardLogos(it).map((b: any) => <span class="card__brand" style={`--logo-s:${b.logoScale ?? 1}`}><Img src={b.logoLight} alt={b.name} sizes="230px" widths={[230, 460]} /></span>)}
               </div>
             )}
             <div class="card__body">
@@ -48,7 +48,8 @@ const cardLogos = (it: any) => (it.brands ?? []).map((id: string) => brands[id])
   .card__logo { position: absolute; top: 1.25rem; left: 1.25rem; width: 120px; z-index: 1; }
   .card__brands { position: absolute; top: 1.5rem; left: 1.5rem; right: 1.5rem; z-index: 1; display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
   .card__brands::before { content: ""; position: absolute; inset: -1.5rem -1.5rem auto -1.5rem; height: 7rem; background: linear-gradient(rgba(0,0,0,.45), transparent); z-index: -1; pointer-events: none; }
-  .card__brands :global(img) { height: 40px; width: auto; max-width: 230px; object-fit: contain; filter: drop-shadow(0 1px 6px rgba(0,0,0,.35)); }
+  .card__brand { display: block; }
+  .card__brands :global(img) { height: calc(40px * var(--logo-s, 1)); width: auto; max-width: 230px; object-fit: contain; filter: drop-shadow(0 1px 6px rgba(0,0,0,.35)); }
   .card__body { position: absolute; left: 1.25rem; right: 1.25rem; bottom: 1.5rem; z-index: 1; }
   .card__title { font-size: var(--fs-h3); margin-bottom: .75rem; }
   .card__more { display: inline-flex; align-items: center; gap: .6rem; margin-top: 1.1rem; padding: .55rem .9rem; font-size: var(--fs-small); font-weight: 500; border: 1px solid rgba(245,245,244,.6); transition: background .2s ease, color .2s ease; }

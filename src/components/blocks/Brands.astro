@@ -17,7 +17,7 @@ const { eyebrow, title, text } = Astro.props;
       {brandList.map((b) => (
         <li class="reveal">
           <a href={url(b.href)}>
-            {b.logo ? <h3 class="brands-grid__logo"><Img src={b.logo} alt={b.name} sizes="200px" widths={[200, 400]} /></h3> : <h3 class="h4">{b.name}</h3>}
+            {b.logo ? <h3 class="brands-grid__logo" style={`--logo-s:${b.logoScale ?? 1}`}><Img src={b.logo} alt={b.name} sizes="200px" widths={[200, 400]} /></h3> : <h3 class="h4">{b.name}</h3>}
             {b.fullName && <p class="brands-grid__full">{b.fullName}</p>}
             <p class="brands-grid__entity">{b.entity}</p>
             <p class="brands-grid__desc">{b.description}</p>
@@ -34,7 +34,7 @@ const { eyebrow, title, text } = Astro.props;
   .brands-grid__list a { display: flex; flex-direction: column; height: 100%; padding: clamp(1.5rem, 2.5vw, 2rem); background: rgba(245,245,244,.04); border: 1px solid var(--line-light); transition: background .25s ease, border-color .25s ease; }
   .brands-grid__list a:hover { background: rgba(245,245,244,.08); border-color: var(--gold); }
   .brands-grid__logo { margin: 0; background: #fff; height: 84px; display: flex; align-items: center; justify-content: center; padding: 1rem 1.25rem; }
-  .brands-grid__logo :global(img) { max-height: 48px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+  .brands-grid__logo :global(img) { max-height: calc(48px * var(--logo-s, 1)); max-width: 100%; width: auto; height: auto; object-fit: contain; }
   .brands-grid__full { font-size: .8125rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gold); margin: .5rem 0 0; }
   .brands-grid__entity { font-size: .8125rem; color: var(--muted-light); margin: .75rem 0 1.25rem; }
   .brands-grid__desc { font-size: var(--fs-small); line-height: 1.55; flex: 1; }

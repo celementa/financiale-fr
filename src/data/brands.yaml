@@ -25,6 +25,7 @@ meyon:
   entity: "Marque de Financiale Gestion Privée"
   logo: /images/logo-meyon.png
   logoLight: /images/logo-meyon-blanc.png   # version blanche (sur photo ou fond sombre)
+  logoScale: 0.7   # taille du logo par rapport aux autres marques (1 = normal) — réduit à la demande du client (01/12)
   description: "Meyon a rejoint Financiale Gestion Privée : ses clients bénéficient de la même offre de gestion privée et du même accompagnement."
   addressKey: boetie
 
