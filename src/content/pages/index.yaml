@@ -3,8 +3,7 @@ seo:
   title: "Groupe Financiale — Gestion privée, family office et sport à Paris"
   description: "Groupe Financiale est l’union de plusieurs expertises au service des patrimoines les plus exigeants : dirigeants, expatriés, familles, sportifs de haut niveau."
   image: /images/gosStDyb5LM9rgOPrmjzkkPUuE.jpg
-# Accueil : page courte qui oriente (hero, bandeau des marques, 3 activités, rappel).
-# Chiffres clés retirés (brief) : à réintégrer sous les cartes si le client le confirme (bloc `stats`).
+# Accueil : page courte qui oriente (hero, bandeau des marques, 3 activités, chiffres clés, rappel).
 blocks:
   - type: hero
     variant: home
@@ -31,6 +30,14 @@ blocks:
         text: "Patrimoine diversifié, plusieurs générations, de nombreux interlocuteurs : les familles ont besoin d'un point d'entrée unique. Coordonner, suivre, transmettre : un accompagnement pensé pour la durée."
         image: /images/yN1OYgVx5PUP9Dtg1IDatab1NuU.jpg
         href: /family-office
+
+  # Chiffres clés sous les cartes (validé par le client le 01/12)
+  - type: stats
+    items:
+      - { value: "450M€", label: "D'encours gérés" }
+      - { value: "20+", label: "Années d'expérience" }
+      - { value: "1000+", label: "Clients accompagnés" }
+      - { value: "5+", label: "Expertises réunies" }
 
   - type: cta
     title: "Votre patrimoine mérite toute notre attention"

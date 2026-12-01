@@ -12,8 +12,10 @@ address:
   country: "FR"
 mapsUrl: "https://maps.app.goo.gl/LeUAmMKD2JFrY1mZA"
 
-logo: /images/4187RpK6xsO25wmMxQB8SdBI98.svg        # logo sombre (en-tête)
-logoLight: /images/yQzyQAPElR1Jrq9WO9c8kpGSM.png    # logo clair (pied de page)
+# Logo du Groupe Financiale en attente (vote en cours) : tant que ces champs sont vides,
+# le nom « Groupe Financiale » s'affiche en texte. Ancien logo Financiale Gestion Privée : 4187RpK6xsO25wmMxQB8SdBI98.svg
+logo: ""        # logo sombre (en-tête)
+logoLight: ""   # logo clair (pied de page)
 
 # Le logo renvoie à l'accueil : pas d'onglet « Accueil ».
 nav:

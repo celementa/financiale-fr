@@ -1,6 +1,6 @@
 ---
 title: "Mentions légales et informations réglementaires"
-updated: "30 novembre 2026"
+updated: "1er décembre 2026"
 ---
 
 <!--
@@ -11,7 +11,7 @@ updated: "30 novembre 2026"
 
 ## 1. Éditeur du site
 
-Le site www.financiale.fr est le site du Groupe Financiale. <mark class="a-valider">Éditeur à confirmer : MEKOR (holding du groupe) ou Financiale Gestion Privée.</mark>
+Le site www.financiale.fr est le site du Groupe Financiale. Il est édité conjointement par les sociétés du groupe : MEKOR (holding), Financiale Gestion Privée et Capital Managers & Associés, présentées ci-dessous et à la section 5.
 
 **MEKOR** (holding du Groupe Financiale)<br>
 Société par actions simplifiée (SAS) au capital de 11 286 €<br>
@@ -86,7 +86,7 @@ En cas de désaccord persistant, et après épuisement des voies de recours inte
 - **Pour l'activité de CIF** : le Médiateur de l'AMF – Autorité des Marchés Financiers, 17 place de la Bourse – 75082 Paris Cedex 02 – formulaire en ligne : [www.amf-france.org/fr/le-mediateur](https://www.amf-france.org/fr/le-mediateur)
 - **Pour les activités de courtage en assurance, d'IOBSP et de transaction immobilière** : CMAP – Médiation de la consommation, 39 avenue Franklin D. Roosevelt – 75008 Paris – consommation@cmap.fr – [www.cmap.fr](https://www.cmap.fr)
 
-<mark class="a-valider">Médiateurs de Capital Managers & Associés à confirmer (identiques à ceux de Financiale Gestion Privée ?).</mark>
+Les médiateurs ci-dessus sont compétents pour Financiale Gestion Privée comme pour Capital Managers & Associés.
 
 À défaut de règlement amiable, le litige pourra être porté devant les tribunaux compétents.
 
@@ -110,7 +110,7 @@ Chaque société du groupe est responsable des traitements qu'elle met en œuvre
 
 ### Référent données personnelles
 
-Carole Mallet – partenaires@financiale.fr <mark class="a-valider">(une adresse dédiée aux données personnelles est en cours de création)</mark>
+Carole Mallet – rgpd@financiale.fr
 
 ### Finalités et bases légales
 
@@ -146,7 +146,7 @@ Les données sont destinées aux collaborateurs habilités de la société du gr
 
 Conformément au RGPD et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données, ainsi que du droit de définir des directives relatives au sort de vos données après votre décès. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à tout moment, sans que cela remette en cause la licéité du traitement effectué auparavant.
 
-Pour exercer vos droits : par e-mail à partenaires@financiale.fr ou par courrier à Financiale Gestion Privée – 62, rue La Boétie – 75008 Paris, en justifiant de votre identité si nécessaire.
+Pour exercer vos droits : par e-mail à rgpd@financiale.fr ou par courrier à Financiale Gestion Privée – 62, rue La Boétie – 75008 Paris, en justifiant de votre identité si nécessaire.
 
 Pour les traitements liés à la lutte contre le blanchiment de capitaux et le financement du terrorisme, le droit d'accès s'exerce auprès de la CNIL (article L.561-45 du Code monétaire et financier).
 

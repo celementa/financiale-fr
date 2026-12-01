@@ -8,7 +8,7 @@ blocks:
     image: /images/R1z8F1VOfbVRQu1HHWUpXcdAPi0.jpg
     title: "Vous avez bâti une entreprise.\nProtégez ce qu'elle représente."
     text: "De la création à la cession, Financiale accompagne les dirigeants sur l'ensemble de leurs enjeux patrimoniaux — professionnels et personnels."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -65,7 +65,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit patrimonial complet", text: "Analyse complète de votre situation — statut juridique, rémunération, actifs personnels et professionnels, fiscalité, prévoyance. Un état des lieux objectif avant toute recommandation." }
       - { label: "2ème étape", title: "Stratégie personnalisée", text: "Construction d'un plan patrimonial cohérent avec vos objectifs de dirigeant — optimisation immédiate, préparation à la cession, transmission. Documenté, argumenté, validé avec vous chaque année avant la clôture de votre exercice." }

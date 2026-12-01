@@ -9,7 +9,7 @@ blocks:
     image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
     title: "Votre carrière a une durée.\nVotre patrimoine, non."
     text: "Financiale accompagne les sportifs de haut niveau à chaque étape, du premier contrat professionnel jusqu'à l'après-carrière. Une stratégie patrimoniale construite pour durer au-delà du sport."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: brandIntro
     eyebrow: "Financiale Sport"
@@ -84,7 +84,7 @@ blocks:
     eyebrow: "Processus"
     title: "Une approche structurée, de l'audit à l'après-carrière."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit complet", text: "Analyse de vos revenus, actifs, contrats, exposition fiscale et besoins de protection. On part de votre réalité, pas d'un modèle standard." }
       - { label: "2ème étape", title: "Stratégie personnalisée", text: "Un plan patrimonial documenté, par verticale, fiscalité, immobilier, prévoyance, droit à l'image, validé avec vous et vos conseils habituels." }

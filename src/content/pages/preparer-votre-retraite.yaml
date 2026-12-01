@@ -8,7 +8,7 @@ blocks:
     image: /images/BtJUBEL0ejCVjHk0bS8YqjyVM.jpg
     title: "La retraite ne se prépare\npas au dernier moment."
     text: "Face à l'incertitude des régimes par répartition, Financiale vous accompagne dans la construction d'une stratégie de revenus complémentaires — financiers et immobiliers — adaptée à votre situation et vos objectifs."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -57,7 +57,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit retraite & projection", text: "Analyse de vos droits acquis, simulation de votre pension légale estimée, identification du gap entre votre pension et votre niveau de vie cible. Un état des lieux précis avant toute recommandation." }
       - { label: "2ème étape", title: "Stratégie de revenus complémentaires", text: "Construction d'un plan sur-mesure combinant placements financiers et immobilier — calibré selon votre âge, votre capacité d'épargne, votre statut et votre fiscalité actuelle. Chaque dispositif est justifié et documenté." }

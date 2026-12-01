@@ -8,7 +8,7 @@ blocks:
     image: /images/TmBQ6jq0w8kpahshPD99OsMZmI.jpg
     title: "La fiscalité n'attend pas.\nVotre stratégie non plus."
     text: "Financiale vous accompagne sur l'ensemble des enjeux juridiques et fiscaux liés à votre patrimoine — structuration, optimisation, transmission — avec une approche globale et coordonnée."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -55,7 +55,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit juridique et fiscal", text: "Analyse complète de votre situation — mode de détention actuel, fiscalité, structure juridique, régime matrimonial, objectifs de transmission. Un état des lieux exhaustif avant toute recommandation." }
       - { label: "2ème étape", title: "Stratégie sur-mesure", text: "Construction d'un plan d'optimisation cohérent avec vos objectifs patrimoniaux, coordonné avec vos conseils habituels — notaire, avocat fiscaliste, expert-comptable. Chaque recommandation est documentée et argumentée." }

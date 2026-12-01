@@ -131,6 +131,7 @@ charles-ventura:
   email: charles@financiale.fr
   memberships:
     - { brand: financiale-gestion-privee, pole: experts, role: "Gestion de patrimoine", specialty: "Spécialisé en marchés financiers" }
+    - { brand: financiale-sport, pole: experts, role: "Gestion de patrimoine", specialty: "Spécialisé en marchés financiers" }
 constantin-de-la-monneraye:
   name: "Constantin de la Monneraye"
   photo: /images/team-constantin-de-la-monneraye.jpg
@@ -150,4 +151,4 @@ gentian-cani:
   name: "Gentian Cani"
   photo: /images/team-gentian-cani.jpg
   memberships:
-    - { brand: financiale-sport, pole: experts, role: "Senior advisor", specialty: "Spécialisé en accompagnement international des sportifs" }
+    - { brand: financiale-sport, pole: experts, role: "Senior advisor", specialty: "" }

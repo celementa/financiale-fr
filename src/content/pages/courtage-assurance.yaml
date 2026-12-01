@@ -8,7 +8,7 @@ blocks:
     image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg
     title: "L'assurance que vous méritez ne s'achète pas en ligne."
     text: "Financiale sélectionne pour vous les contrats les plus adaptés à votre situation patrimoniale — en toute indépendance, sur l'ensemble du marché."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -56,7 +56,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit de votre situation", text: "Recensement de vos contrats existants, analyse des garanties, des frais et de leur cohérence avec vos objectifs patrimoniaux actuels. Un état des lieux objectif et sans complaisance." }
       - { label: "2ème étape", title: "Mise en concurrence & sélection", text: "Nous consultons l'ensemble des compagnies présentes sur le marché et sélectionnons les solutions les mieux adaptées à votre profil — sans contrainte de distribution ni conflit d'intérêt." }

@@ -8,7 +8,7 @@ blocks:
     image: /images/jhKRVZIOXcHBpVAOuR76Qq8Jc.jpg
     title: "L'immobilier comme levier patrimonial.\nPas comme placement par défaut."
     text: "Financiale vous accompagne dans une stratégie immobilière globale et cohérente — de l'investissement locatif à la pierre papier, du neuf à l'ancien, du direct à l'indirect."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -57,7 +57,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit patrimonial & capacité d'investissement", text: "Analyse de votre situation fiscale, de votre capacité d'emprunt et de vos objectifs patrimoniaux. Nous identifions le type d'investissement immobilier le plus adapté avant toute recommandation de bien ou de dispositif." }
       - { label: "2ème étape", title: "Sélection & structuration", text: "Identification des opportunités via notre réseau de partenaires, choix du dispositif fiscal optimal, structuration juridique de l'opération — SCI, nom propre, démembrement. Chaque décision est argumentée et documentée." }

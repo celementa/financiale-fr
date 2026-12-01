@@ -8,7 +8,7 @@ blocks:
     image: /images/C6IOrTxt7g80JYySp5ZLhduaQ.jpg
     title: "Votre patrimoine au service\nde vos projets de vie."
     text: "Financiale structure votre patrimoine avec une approche globale, des solutions personnalisées et un suivi dans la durée — du premier entretien à la réalisation de vos objectifs."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -54,7 +54,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "La rencontre", text: "Un premier rendez-vous pour vous connaître — vos objectifs, votre situation personnelle et professionnelle, vos projets de vie. C'est la base de tout conseil de qualité." }
       - { label: "2ème étape", title: "L'étude", text: "Analyse approfondie par nos experts, synthèse patrimoniale globale, construction d'une stratégie personnalisée. Formalisée dans une lettre de mission signée mutuellement." }

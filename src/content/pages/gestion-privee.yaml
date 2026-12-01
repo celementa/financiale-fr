@@ -10,7 +10,7 @@ blocks:
     eyebrow: "Gestion privée"
     title: "L'intégralité de vos enjeux patrimoniaux. Une seule équipe."
     text: "Neuf domaines d'expertise couvrant le spectre complet de la gestion de patrimoine pour les dirigeants, les familles et les situations les plus complexes."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   # Présentation commune Financiale Gestion Privée + Meyon (ancre #meyon pour le bandeau des marques)
   - type: brandIntro

@@ -9,7 +9,7 @@ blocks:
     image: /images/yfxhyJyzb5PtOZ3qqeVCCBuhgfk.jpg
     title: "Votre patrimoine familial,\ncoordonné dans sa globalité."
     text: "Financiale Family Office accompagne les familles et les dirigeants dans la gestion globale, la structuration et la transmission de leurs actifs — avec la rigueur d'une banque privée et l'indépendance d'un cabinet conseil."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   # Présentation de CM&A (nom complet, adresse et téléphone depuis brands.yaml)
   - type: brandIntro
@@ -78,7 +78,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée, de l'audit à la coordination dans la durée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Audit patrimonial complet", text: "Recensement complet de vos actifs, passifs, flux, engagements fiscaux, structure juridique et objectifs familiaux. Une cartographie exhaustive avant toute recommandation." }
       - { label: "2ème étape", title: "Stratégie personnalisée", text: "Construction d'une architecture patrimoniale cohérente avec vos projets de vie — transmission, préservation, développement, gouvernance familiale. Documentée, argumentée, validée avec vous." }

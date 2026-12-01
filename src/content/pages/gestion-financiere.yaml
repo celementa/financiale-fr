@@ -8,7 +8,7 @@ blocks:
     image: /images/HCiJkq8mG0xwMV65hcaxUrSwAY.jpg
     title: "Vos actifs financiers pilotés avec rigueur et indépendance."
     text: "De la gestion déléguée au private equity sur-mesure — Financiale construit et pilote votre allocation financière en fonction de votre profil, vos objectifs et votre appétence au risque."
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
 
   - type: context
     eyebrow: "Le contexte"
@@ -56,7 +56,7 @@ blocks:
     eyebrow: "Notre méthode"
     title: "Une approche structurée."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
-    cta: { label: "Demander un diagnostic", href: /contact }
+    cta: { label: "Demander à être contacté", href: /contact }
     steps:
       - { label: "1ère étape", title: "Définition du profil de risque", text: "Analyse de votre situation financière, de votre connaissance des marchés, de vos objectifs et de votre horizon d'investissement. Votre profil de risque est formalisé et actualisé à chaque événement de vie significatif." }
       - { label: "2ème étape", title: "Construction de l'allocation", text: "Définition d'une allocation de référence issue des convictions de nos experts internes et d'un réseau de partenaires externes approuvés — actions, obligations, immobilier coté, private equity, produits structurés. Chaque décision est argumentée." }

@@ -13,7 +13,7 @@ financiale-gestion-privee:
   bannerLabel: "FINANCIALE GESTION PRIVÉE"
   href: /gestion-privee
   entity: "Financiale Gestion Privée (SARL)"
-  logo: ""            # logo à venir : laisser vide pour afficher le nom en texte
+  logo: /images/logo-financiale-gestion-privee.png            # logo à venir : laisser vide pour afficher le nom en texte
   description: "Conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite et transmission, pour les dirigeants, les familles, les expatriés et les particuliers."
   addressKey: boetie
 
@@ -22,7 +22,7 @@ meyon:
   bannerLabel: "MEYON"
   href: /gestion-privee#meyon
   entity: "Marque de Financiale Gestion Privée"
-  logo: ""
+  logo: /images/logo-meyon.png
   description: "Meyon a rejoint Financiale Gestion Privée : ses clients bénéficient de la même offre de gestion privée et du même accompagnement."
   addressKey: boetie
 
@@ -31,7 +31,7 @@ financiale-sport:
   bannerLabel: "FINANCIALE SPORT"
   href: /sport
   entity: "Marque de Financiale Gestion Privée"
-  logo: ""
+  logo: /images/logo-financiale-sport.png
   description: "Carrières courtes, revenus élevés et irréguliers, exposition médiatique : un accompagnement patrimonial pensé pour les sportifs de haut niveau."
   addressKey: boetie
 
@@ -41,7 +41,7 @@ cma:
   bannerLabel: "CM&A"
   href: /family-office
   entity: "Capital Managers & Associés (SAS)"
-  logo: ""
+  logo: /images/logo-cma.png
   description: "Le family office du groupe : coordination globale des actifs, reporting institutionnel, gouvernance familiale et relation avec vos conseils juridiques et fiscaux."
   addressKey: opera
 
