@@ -24,7 +24,6 @@ blocks:
       text: "Revenus élevés et irréguliers, carrière courte, mobilité internationale, exposition médiatique, droits à l'image, risque de blessure : la situation patrimoniale d'un sportif professionnel appelle des réponses sur mesure. Financiale Sport accompagne les sportifs et l'écosystème qui les entoure : clubs, agents et acteurs de l'e-sport."
       image: /images/9KlHhIfIvatupPhBDxOYfxWPa4.png
     listTitle: "Nos expertises"
-    numbered: true
     ctaBottom: { label: "Demander à être contacté", href: /contact }
     items:
       - { title: "Prévoyance", text: "Blessure, suspension, fin de contrat anticipée, les risques sont réels. Nous identifions et mettons en place les solutions de prévoyance adaptées à votre statut et vos revenus.", image: /images/HYHztuv7HuPrDsXUISfgoB67uKk.jpg }

@@ -21,7 +21,7 @@ blocks:
   - type: services
     tone: dark
     eyebrow: "Nos expertises"
-    title: "Une coordination sur mesure."
+    title: "Un savoir-faire au service de votre famille."
     text: "Vision consolidée de vos actifs, reporting régulier, organisation de la gouvernance familiale, préparation de la transmission : CM&A coordonne chaque dimension de votre patrimoine, en France comme à l'international, aux côtés de vos conseils habituels."
     items:
       - title: "Assistance fiscale & juridique"
@@ -39,11 +39,8 @@ blocks:
       - title: "Structuration patrimoniale"
         text: "Organisation et optimisation de l'ensemble de vos actifs — financiers, immobiliers, professionnels — dans une architecture cohérente et fiscalement efficiente."
         image: /images/Z6O0sZVQjXOmlUjxRftuKpN9DaE.jpg
-      - title: "Préservation & sécurisation"
-        text: "Protection du capital familial, couverture des risques, prévoyance — nous anticipons les aléas pour que votre patrimoine reste intact face aux imprévus."
-        image: /images/J3pPB6HWOjabRg1Qaq5DG8KxJiM.jpg
       - title: "Développement & investissement"
-        text: "Sélection des meilleures opportunités d'investissement financières et immobilières, adaptées à vos objectifs de rendement et à votre profil de risque."
+        text: "Sélection d'opportunités d'investissement financières et immobilières, adaptées à vos objectifs de rendement et à votre profil de risque."
         image: /images/YokVoiOK3LMY1DP39hamPMnAX2A.jpg
       - title: "Pilotage & reporting"
         text: "Suivi régulier de vos actifs, reporting mensuel consolidé, tableaux de bord personnalisés — une vision claire et instantanée de l'état de votre patrimoine."
@@ -52,22 +49,14 @@ blocks:
   - type: process
     tone: dark
     eyebrow: "Notre méthode"
-    title: "Une approche structurée, de l'audit à la coordination dans la durée."
+    title: "Une coordination dans la durée, étape par étape."
     image: /images/t6XXePITS3KiUdIGDxKcDtDZPIY.jpg
     cta: { label: "Demander à être contacté", href: /contact }
     steps:
-      - { label: "1ère étape", title: "Audit patrimonial complet", text: "Recensement complet de vos actifs, passifs, flux, engagements fiscaux, structure juridique et objectifs familiaux. Une cartographie exhaustive avant toute recommandation." }
+      - { label: "1ère étape", title: "Audit patrimonial complet", text: "Recensement de vos actifs, passifs, flux, engagements fiscaux, structure juridique et objectifs familiaux. Une cartographie précise avant toute recommandation." }
       - { label: "2ème étape", title: "Stratégie personnalisée", text: "Construction d'une architecture patrimoniale cohérente avec vos projets de vie — transmission, préservation, développement, gouvernance familiale. Documentée, argumentée, validée avec vous." }
-      - { label: "3ème étape", title: "Mise en œuvre", text: "Activation de notre réseau d'experts partenaires, coordination avec vos conseils habituels, mise en place des solutions retenues." }
-      - { label: "4ème étape", title: "Suivi continu", text: "Tableau de bord patrimonial consolidé, reporting mensuel institutionnel, points réguliers avec votre conseiller dédié. Votre patrimoine est suivi avec la rigueur d'un family office institutionnel." }
-
-  - type: features
-    title: "La valeur ajoutée de notre family office"
-    items:
-      - { title: "Une vision consolidée", text: "L'ensemble de vos actifs, quels que soient les établissements qui les détiennent, réuni dans un suivi unique." }
-      - { title: "Une coordination de vos conseils", text: "Banques, assureurs, notaires, avocats et experts-comptables travaillent dans une même direction." }
-      - { title: "Un accompagnement dans la durée", text: "Un conseiller dédié qui connaît votre famille, votre histoire et vos projets." }
-      - { title: "Une approche familiale et intergénérationnelle", text: "Gouvernance familiale, préparation de la transmission et accompagnement des générations suivantes." }
+      - { label: "3ème étape", title: "Mise en œuvre", text: "Activation d'un réseau d'experts partenaires, coordination avec vos conseils habituels, mise en place des solutions retenues." }
+      - { label: "4ème étape", title: "Suivi continu", text: "Tableau de bord patrimonial consolidé, reporting régulier et points d'étape avec votre conseiller dédié, pour un suivi rigoureux de votre patrimoine dans la durée." }
 
   - type: teamDirectory
     eyebrow: "Notre équipe"

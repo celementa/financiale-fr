@@ -33,8 +33,8 @@ blocks:
       - { title: "Engagement", text: "Un patrimoine évolue avec les projets de vie. L'adéquation des solutions est vérifiée dans la durée, et l'accompagnement s'adapte à chaque étape importante." }
 
   - type: brands
-    eyebrow: "Nos marques"
-    title: "Les marques du groupe"
+    eyebrow: "Le Groupe Financiale"
+    title: "Nos maisons"
     # Ordre des cartes (Meyon apparaît avec Financiale Gestion Privée, logo plus petit)
     order: [financiale-gestion-privee, financiale-sport, cma]
 

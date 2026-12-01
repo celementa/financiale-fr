@@ -19,19 +19,19 @@ blocks:
     text: "Financiale Gestion Privée accueille les équipes et les clients de Meyon. Vous retrouvez le même accompagnement, enrichi de toute l'expertise de Financiale : conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite et transmission, pour les dirigeants, les familles, les expatriés et les particuliers."
 
   - type: services
-    tone: light
+    tone: dark
     eyebrow: "Ce qu'on vous propose"
     title: "Nos expertises."
     text: "Chaque expertise est portée par des conseillers spécialisés, coordonnés pour traiter votre situation dans sa globalité."
     asideImage: /images/OGB7YSYc43R2h0mY3dL0JKgU4.jpg
     items:
-      - { title: "Accompagnement du dirigeant d'entreprise", text: "Rémunération, holding, cession, transmission — les enjeux patrimoniaux d'un dirigeant sont indissociables de son entreprise. Nous construisons une stratégie qui couvre les deux.", image: /images/fEezyjgsNZp0tpLc5LsV67mDrzc.jpg, href: /accompagnement-dirigeant }
-      - { title: "Aide juridique et fiscale", text: "Optimisation fiscale, structuration juridique, ingénierie patrimoniale — nos experts coordonnent les dimensions légales et fiscales de votre patrimoine.", image: /images/zvgVs1u7HU5QjtbOBagQmyo3JM.jpg, href: /aide-juridique-fiscale }
-      - { title: "Courtage d'assurance", text: "Prévoyance, protection des proches, assurance-vie — nous sélectionnons les meilleures solutions du marché, en toute transparence.", image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg, href: /courtage-assurance }
-      - { title: "Méthodologie et approche patrimoniale", text: "Notre méthode repose sur un audit global avant toute recommandation. Une vision d'ensemble objective, pour construire une architecture patrimoniale cohérente avec vos projets de vie.", image: /images/fI0y0o6X2hSAf1qndKPoirRBQ.jpg, href: /methodologie-approche-patrimoniale }
-      - { title: "Investissements immobiliers", text: "Immobilier locatif, SCI, SCPI, démembrement — nous identifions les opportunités adaptées à votre situation fiscale et patrimoniale pour constituer un actif immobilier solide et durable.", image: /images/q0jp5uyALv57z4VYT669LCrnJNo.jpg, href: /investissements-immobiliers }
-      - { title: "Préparer votre retraite", text: "PER, assurance-vie, revenus complémentaires — une stratégie construite en amont pour aborder la retraite avec sérénité.", image: /images/X5m65PTS6OPBDfXmfonixmif6E.jpg, href: /preparer-votre-retraite }
-      - { title: "Gestion financière", text: "Allocation d'actifs, mandat de gestion, gestion conseillée, produits structurés — nous pilotons ou accompagnons la gestion de vos actifs financiers avec rigueur et indépendance.", image: /images/jaxHO9Fn3ZfYeGHgjoqH2OfRqs.jpg, href: /gestion-financiere }
+      - { title: "Accompagnement du dirigeant d'entreprise", text: "Rémunération, holding, cession, transmission — les enjeux patrimoniaux d'un dirigeant sont indissociables de son entreprise. Nous construisons une stratégie qui couvre les deux.", image: /images/fEezyjgsNZp0tpLc5LsV67mDrzc.jpg }
+      - { title: "Aide juridique et fiscale", text: "Optimisation fiscale, structuration juridique, ingénierie patrimoniale — nos experts coordonnent les dimensions légales et fiscales de votre patrimoine.", image: /images/zvgVs1u7HU5QjtbOBagQmyo3JM.jpg }
+      - { title: "Courtage d'assurance", text: "Prévoyance, protection des proches, assurance-vie — nous sélectionnons les meilleures solutions du marché, en toute transparence.", image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg }
+      - { title: "Méthodologie et approche patrimoniale", text: "Notre méthode repose sur un audit global avant toute recommandation. Une vision d'ensemble objective, pour construire une architecture patrimoniale cohérente avec vos projets de vie.", image: /images/fI0y0o6X2hSAf1qndKPoirRBQ.jpg }
+      - { title: "Investissements immobiliers", text: "Immobilier locatif, SCI, SCPI, démembrement — nous identifions les opportunités adaptées à votre situation fiscale et patrimoniale pour constituer un actif immobilier solide et durable.", image: /images/q0jp5uyALv57z4VYT669LCrnJNo.jpg }
+      - { title: "Préparer votre retraite", text: "PER, assurance-vie, revenus complémentaires — une stratégie construite en amont pour aborder la retraite avec sérénité.", image: /images/X5m65PTS6OPBDfXmfonixmif6E.jpg }
+      - { title: "Gestion financière", text: "Allocation d'actifs, mandat de gestion, gestion conseillée, produits structurés — nous pilotons ou accompagnons la gestion de vos actifs financiers avec rigueur et indépendance.", image: /images/jaxHO9Fn3ZfYeGHgjoqH2OfRqs.jpg }
 
   - type: process
     tone: dark
