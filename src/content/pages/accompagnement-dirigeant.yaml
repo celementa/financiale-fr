@@ -3,6 +3,7 @@ seo:
   title: "Accompagnement du dirigeant d'entreprise — Financiale"
   description: "De la création à la cession, Financiale accompagne les dirigeants sur l'ensemble de leurs enjeux patrimoniaux — professionnels et personnels."
   image: /images/R1z8F1VOfbVRQu1HHWUpXcdAPi0.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/R1z8F1VOfbVRQu1HHWUpXcdAPi0.jpg

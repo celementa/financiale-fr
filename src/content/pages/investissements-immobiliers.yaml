@@ -3,6 +3,7 @@ seo:
   title: "Investissements immobiliers — Financiale"
   description: "Financiale vous accompagne dans une stratégie immobilière globale et cohérente — de l'investissement locatif à la pierre papier, du neuf à l'ancien."
   image: /images/jhKRVZIOXcHBpVAOuR76Qq8Jc.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/jhKRVZIOXcHBpVAOuR76Qq8Jc.jpg

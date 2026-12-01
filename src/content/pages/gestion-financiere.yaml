@@ -3,6 +3,7 @@ seo:
   title: "Gestion financière indépendante — Financiale"
   description: "De la gestion déléguée au private equity sur-mesure, Financiale construit et pilote votre allocation financière selon votre profil et vos objectifs."
   image: /images/HCiJkq8mG0xwMV65hcaxUrSwAY.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/HCiJkq8mG0xwMV65hcaxUrSwAY.jpg

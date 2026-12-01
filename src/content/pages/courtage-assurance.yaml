@@ -3,6 +3,7 @@ seo:
   title: "Courtage d'assurance indépendant — Financiale"
   description: "Financiale sélectionne pour vous les contrats les plus adaptés à votre situation patrimoniale — en toute indépendance, sur l'ensemble du marché."
   image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/8TmQscEE5gDd0MrdxtdlRYthtI.jpg

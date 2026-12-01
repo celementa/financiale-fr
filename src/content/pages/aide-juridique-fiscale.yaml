@@ -3,6 +3,7 @@ seo:
   title: "Aide juridique et fiscale — Financiale"
   description: "Financiale vous accompagne sur l'ensemble des enjeux juridiques et fiscaux liés à votre patrimoine — structuration, optimisation, transmission."
   image: /images/TmBQ6jq0w8kpahshPD99OsMZmI.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/TmBQ6jq0w8kpahshPD99OsMZmI.jpg

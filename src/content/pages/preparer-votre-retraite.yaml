@@ -3,6 +3,7 @@ seo:
   title: "Préparer votre retraite — Financiale"
   description: "Construisez une stratégie de revenus complémentaires pour la retraite — PER, assurance-vie, immobilier — adaptée à votre situation et vos objectifs."
   image: /images/BtJUBEL0ejCVjHk0bS8YqjyVM.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/BtJUBEL0ejCVjHk0bS8YqjyVM.jpg

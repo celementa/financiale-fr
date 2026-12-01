@@ -5,7 +5,7 @@ export const GET: APIRoute = async ({ site }) => {
   const pages = await getCollection('pages');
   const posts = await getCollection('blog', (p) => !p.data.draft);
   const urls = [
-    ...pages.map((p) => ({ loc: `/${p.data.slug}`, lastmod: undefined as string | undefined })),
+    ...pages.filter((p) => !p.data.hidden).map((p) => ({ loc: `/${p.data.slug}`, lastmod: undefined as string | undefined })),
     { loc: '/contact', lastmod: undefined },
     { loc: '/blog', lastmod: undefined },
     { loc: '/mentions-legales', lastmod: undefined },

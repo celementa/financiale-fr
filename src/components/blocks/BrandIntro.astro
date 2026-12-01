@@ -13,41 +13,46 @@ const items = ids.map((id) => ({ id, ...brands[id] }));
 const addr = items[0] ? addresses[items[0].addressKey] : undefined;
 ---
 <section class="section section--paper brand-intro">
-  <div class="container brand-intro__grid">
-    <div>
-      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-      <div class="brand-intro__names">
-        {items.map((b) => (
-          <div class="brand-intro__name" id={b.id === 'meyon' ? 'meyon' : undefined} style={`--logo-s:${b.logoScale ?? 1}`}>
-            {b.logo ? <Img src={b.logo} alt={b.name} sizes="380px" widths={[380, 760]} class="brand-intro__logo" /> : <p class="brand-intro__wordmark">{b.name}</p>}
-          </div>
-        ))}
-      </div>
+  <!-- Présentation centrée façon en-tête de lettre : logos, filet, titre, texte, coordonnées -->
+  <div class="container brand-intro__inner">
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+    <div class="brand-intro__names">
+      {items.map((b) => (
+        <div class="brand-intro__name" id={b.id === 'meyon' ? 'meyon' : undefined} style={`--logo-s:${b.logoScale ?? 1}`}>
+          {b.logo ? <Img src={b.logo} alt={b.name} sizes="320px" widths={[320, 640]} class="brand-intro__logo" /> : <p class="brand-intro__wordmark">{b.name}</p>}
+        </div>
+      ))}
     </div>
-    <div class="brand-intro__body">
-      {title && <h2 class="h3">{title}</h2>}
-      <p class="lead">{text ?? items.map((b) => b.description).join(' ')}</p>
-      {showAddress && addr && (
-        <p class="brand-intro__addr">
-          <a href={addr.mapsUrl} rel="noopener" target="_blank">{addr.line}</a><br />
-          <a href={`tel:${addr.phoneIntl}`}>{addr.phone}</a>
-        </p>
-      )}
-    </div>
+    <span class="brand-intro__rule" aria-hidden="true"></span>
+    {title && <h2 class="h3">{title}</h2>}
+    <p class="lead brand-intro__text">{text ?? items.map((b) => b.description).join(' ')}</p>
+    {showAddress && addr && (
+      <p class="brand-intro__addr">
+        <a href={addr.mapsUrl} rel="noopener" target="_blank">{addr.line}</a>
+        <span aria-hidden="true">·</span>
+        <a href={`tel:${addr.phoneIntl}`}>{addr.phone}</a>
+      </p>
+    )}
   </div>
 </section>
 
 <style>
-  .brand-intro__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
-  .brand-intro__names { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; min-height: 100%; }
-  .brand-intro__grid > div:first-child { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
-  .brand-intro__name :global(.brand-intro__logo) { height: calc(96px * var(--logo-s, 1)); width: auto; max-width: min(100%, 380px); object-fit: contain; object-position: center; }
-  .brand-intro__name { scroll-margin-top: calc(var(--header-h) + 2rem); }
+  .brand-intro__inner { display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 54rem; }
+  .brand-intro__names { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 1.5rem 2.75rem; }
+  .brand-intro__name + .brand-intro__name { padding-left: 2.75rem; border-left: 1px solid var(--line-dark, #d9d6cf); }
+  .brand-intro__name :global(.brand-intro__logo) { display: block; height: calc(64px * var(--logo-s, 1)); width: auto; max-width: min(100%, 260px); object-fit: contain; }
+  .brand-intro__name { scroll-margin-top: calc(var(--header-h) + 2rem); display: flex; justify-content: center; }
+  .brand-intro__name :global(picture) { display: flex; justify-content: center; }
   .brand-intro__wordmark { font-family: var(--font-display); font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem); line-height: 1.05; color: var(--navy); margin: 0; }
-  .brand-intro__full { font-size: var(--fs-small); text-transform: uppercase; letter-spacing: .06em; color: var(--bronze); margin-top: .5rem; }
-  .brand-intro__body h2 { margin-bottom: 1.5rem; }
-  .brand-intro__addr { margin-top: 2rem; font-size: var(--fs-small); line-height: 1.8; }
+  .brand-intro__rule { display: block; width: 3.5rem; height: 1px; background: var(--bronze); margin: clamp(2rem, 4vw, 2.75rem) 0; }
+  .brand-intro__inner h2 { margin-bottom: 1.25rem; }
+  .brand-intro__text { max-width: 44rem; }
+  .brand-intro__addr { margin-top: 1.75rem; font-size: var(--fs-small); display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem .75rem; }
   .brand-intro__addr a { text-decoration: underline; text-underline-offset: 3px; }
   .brand-intro__addr a:hover { color: var(--bronze); }
-  @media (max-width: 900px) { .brand-intro__grid { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) {
+    .brand-intro__names { gap: 1rem 1.5rem; }
+    .brand-intro__name + .brand-intro__name { padding-left: 1.5rem; }
+    .brand-intro__name :global(.brand-intro__logo) { height: calc(46px * var(--logo-s, 1)); }
+  }
 </style>

@@ -25,6 +25,8 @@ const pages = defineCollection({
     }),
     // Adresses du pied de page pour cette page (clés de brands.yaml > _addresses). Par défaut : toutes.
     footer: z.array(z.string()).optional(),
+    // Page en ligne mais non liée et non indexée (pages de détail des expertises, en relecture)
+    hidden: z.boolean().optional(),
     blocks: z.array(
       z.object({ type: z.enum(BLOCK_TYPES) }).passthrough(),
     ),

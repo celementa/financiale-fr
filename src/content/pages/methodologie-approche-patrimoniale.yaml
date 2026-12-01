@@ -3,6 +3,7 @@ seo:
   title: "Méthodologie et approche patrimoniale — Financiale"
   description: "Financiale structure votre patrimoine avec une approche globale, des solutions personnalisées et un suivi dans la durée."
   image: /images/C6IOrTxt7g80JYySp5ZLhduaQ.jpg
+hidden: true   # non liée depuis le site et non indexée (relecture des textes par le client)
 blocks:
   - type: hero
     image: /images/C6IOrTxt7g80JYySp5ZLhduaQ.jpg
