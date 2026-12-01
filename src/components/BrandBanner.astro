@@ -1,5 +1,5 @@
 ---
-/** Bandeau défilant des marques du groupe (texte cliquable ; logo si renseigné dans brands.yaml). */
+/** Bandeau défilant des marques du groupe, en texte cliquable (demande du brief : « en texte cliquable et pas uniquement en logos »). */
 import Img from './Img.astro';
 import { brandList } from '../lib/data';
 import { url } from '../lib/url';
@@ -13,7 +13,7 @@ const items = brandList;
         {items.map((b) => (
           <li>
             <a href={url(b.href)} tabindex={copy > 0 ? -1 : undefined}>
-              {b.logo ? <Img src={b.logo} alt={b.name} sizes="210px" widths={[210, 420]} /> : <span>{b.bannerLabel}</span>}
+              <span>{b.bannerLabel}</span>
             </a>
           </li>
         ))}

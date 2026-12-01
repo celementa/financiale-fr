@@ -22,14 +22,17 @@ blocks:
         text: "Conseil en investissement, optimisation fiscale, immobilier patrimonial, retraite, transmission. Une approche pluridisciplinaire pour chaque situation"
         image: /images/m7qgHvRe74ozAVq0FE7mkjnghI.jpg
         href: /gestion-privee
+        brands: [financiale-gestion-privee, meyon]
       - title: "Sport"
         text: "Carrières courtes, revenus élevés et irréguliers, exposition médiatique : les sportifs de haut niveau ont des enjeux patrimoniaux spécifiques. Structurer, protéger, anticiper : un accompagnement pensé pour eux."
         image: /images/S5jPZdSW7EKjju3inIkIWtQQ.png
         href: /sport
+        brands: [financiale-sport]
       - title: "Family Office"
         text: "Patrimoine diversifié, plusieurs générations, de nombreux interlocuteurs : les familles ont besoin d'un point d'entrée unique. Coordonner, suivre, transmettre : un accompagnement pensé pour la durée."
         image: /images/yN1OYgVx5PUP9Dtg1IDatab1NuU.jpg
         href: /family-office
+        brands: [cma]
 
   # Chiffres clés sous les cartes (validé par le client le 01/12)
   - type: stats
