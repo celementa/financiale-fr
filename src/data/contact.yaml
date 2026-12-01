@@ -4,7 +4,7 @@ seo:
   description: "Un premier échange confidentiel, sans engagement. Un conseiller vous rappelle sous 24h."
 title: "Parlons de votre patrimoine."
 text: "Un premier échange confidentiel, sans engagement. Un conseiller vous rappelle sous 24h."
-officeTitle: "Financiale — Paris"
+officeTitle: "Groupe Financiale — Paris"
 # Bureaux affichés sur la page contact (lien « Itinéraire » vers la carte)
 offices:
   - label: "Paris 8e"
@@ -20,7 +20,7 @@ submitLabel: "Envoyer ma demande"
 successMessage: "Merci. Votre demande a bien été envoyée — un conseiller vous rappelle sous 24h."
 errorMessage: "L'envoi a échoué. Merci de réessayer ou de nous appeler au 01 45 25 29 69."
 privacyNotice: >-
-  Les informations recueillies sont utilisées uniquement par Financiale pour répondre à votre demande
+  Les informations recueillies sont utilisées uniquement par le Groupe Financiale pour répondre à votre demande
   et ne sont jamais transmises à des tiers. Elles sont hébergées dans l'Union européenne. Vous disposez
   d'un droit d'accès, de rectification et de suppression : voir nos mentions légales.
 profiles:
