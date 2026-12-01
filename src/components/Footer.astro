@@ -44,7 +44,7 @@ const year = new Date().getFullYear();
       <div>
         <!-- Logo volontairement petit et aligné à gauche -->
         <a href={url('/')} class="site-footer__logo" aria-label="Groupe Financiale — accueil">
-          {site.logoLight ? <Img src={site.logoLight} alt="Groupe Financiale" sizes="140px" widths={[140, 280]} /> : <span class="wordmark"><span>Groupe</span><span class="wordmark__2">Financiale</span></span>}
+          {site.logoLight ? <Img src={site.logoLight} alt="Groupe Financiale" sizes="140px" widths={[140, 280]} /> : <span class="wordmark">Groupe Financiale</span>}
         </a>
         <address>
           {shown.map((a) => (
@@ -81,8 +81,7 @@ const year = new Date().getFullYear();
   }
   .site-footer__logo { display: block; width: 140px; margin-bottom: 1.25rem; }
   .site-footer__logo :global(img) { width: 140px; height: auto; }
-  .wordmark { display: flex; flex-direction: column; font-family: 'Urbanist', var(--font-body); font-weight: 500; font-size: 1.6rem; line-height: 1.02; letter-spacing: -0.01em; color: var(--paper); }
-  .wordmark__2 { padding-left: 1.05em; }
+  .wordmark { display: block; white-space: nowrap; font-family: 'Urbanist', var(--font-body); font-weight: 500; font-size: 1.6rem; line-height: 1.02; letter-spacing: -0.01em; color: var(--paper); }
   .site-footer address { font-style: normal; font-size: 1rem; line-height: 1.7; }
   .site-footer__meta { font-size: var(--fs-small); margin: 0; }
   .site-footer__legal {
