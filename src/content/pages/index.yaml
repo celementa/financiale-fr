@@ -10,7 +10,6 @@ blocks:
     image: /images/gosStDyb5LM9rgOPrmjzkkPUuE.jpg
     title: "L’expertise patrimoniale au\nservice de votre patrimoine."
     text: "Groupe Financiale est l’union de plusieurs expertises au service des patrimoines les plus exigeants : dirigeants, expatriés, familles, sportifs de haut niveau."
-    secondary: { label: "Nos expertises", href: /gestion-privee }
 
   - type: brandBanner
 
