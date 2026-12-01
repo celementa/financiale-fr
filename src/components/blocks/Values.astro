@@ -21,7 +21,7 @@ const { eyebrow, title, text, items = [] } = Astro.props;
 <style>
   .values :global(.values__title) { color: var(--cream); }
   .values__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .values__grid li { background: var(--cream); color: var(--navy); padding: clamp(1.5rem, 3vw, 2.5rem); display: flex; flex-direction: column; gap: 4rem; justify-content: space-between; min-height: 22rem; }
+  .values__grid li { background: var(--cream); color: var(--navy); padding: clamp(1.5rem, 3vw, 2.5rem); display: flex; flex-direction: column; gap: 1.25rem; justify-content: flex-start; }
   .values__grid p { font-size: var(--fs-small); }
   @media (max-width: 900px) { .values__grid { grid-template-columns: 1fr; } .values__grid li { min-height: 0; gap: 1.5rem; } }
 </style>
