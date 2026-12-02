@@ -1,155 +1,158 @@
 # Trombinoscope du Groupe Financiale — source unique pour toutes les pages.
-# Source : « liste des équipes du Groupe Financiale.xlsx » (novembre 2026).
+# Source : « liste des équipes du Groupe Financiale.xlsx » (novembre 2026), titres mis à jour par le client le 02/12/2026.
 #
 # Chaque personne a une ou plusieurs appartenances (memberships), une par marque :
 #   brand     : identifiant de la marque (src/data/brands.yaml), ou « groupe » pour la direction du groupe
-#   pole      : direction | experts | operations  (filtres du trombinoscope)
-#   role      : fonction affichée sur la page de cette marque
+#   pole      : associes | seniors | ingenierie | pilotage  (filtres du trombinoscope)
+#   role      : fonction affichée sur la fiche
 #   specialty : spécialité (facultative)
-# L'ordre d'affichage suit les pôles, puis les associés, puis l'ordre de ce fichier.
+# L'ordre d'affichage suit les pôles, puis l'ordre de ce fichier.
 # email : facultatif (affiché sur la fiche, masqué aux robots de collecte simples).
 
 _poles:
-  direction: "Direction générale"
-  experts: "Experts"
-  operations: "Fonctions opérationnelles"
+  associes: "Associés"
+  seniors: "Senior Advisors"
+  ingenierie: "Ingénierie et conseil"
+  pilotage: "Pilotage et conformité"
 
-# --- Direction du groupe (en tête de la page Le Groupe uniquement) ---------------
+# --- Direction du groupe (en tête de la page Le Groupe uniquement) ---
 vincent-mallet:
   name: "Vincent Mallet"
   photo: /images/team-vincent-mallet.jpg
   email: vincent@financiale.fr
   memberships:
-    - { brand: groupe, role: "Président", specialty: "Spécialisé en marchés financiers, droit civil et sportif" }
+    - { brand: groupe, role: "Président", specialty: "Patrimoine des dirigeants et des sportifs" }
 carole-mallet:
   name: "Carole Mallet"
   photo: /images/team-carole-mallet.jpg
   email: carole@financiale.fr
   memberships:
-    - { brand: groupe, role: "Directrice générale", specialty: "Spécialisée en droit fiscal" }
+    - { brand: groupe, role: "Directrice générale", specialty: "Ancienne avocate spécialisée en droit fiscal patrimonial" }
 
-# --- CM&A -------------------------------------------------------------------------
+# --- Associés ---
 christine-leroy:
   name: "Christine Leroy"
   photo: /images/team-christine-leroy.jpg
   email: christine.leroy@capitalmanagers.fr
   memberships:
-    - { brand: cma, pole: direction, role: "Associée – Directrice générale CM&A", specialty: "Spécialisée en contrôle de gestion" }
+    - { brand: cma, pole: associes, role: "Associée – Directrice générale CM&A" }
 charles-antoine-bouvet:
   name: "Charles-Antoine Bouvet"
   photo: /images/team-charles-antoine-bouvet.jpg
   email: charles-antoine.bouvet@capitalmanagers.fr
   memberships:
-    - { brand: cma, pole: experts, role: "Associé", specialty: "Spécialisé en offre commerciale" }
+    - { brand: cma, pole: associes, role: "Associé", specialty: "Offre commerciale" }
 brice-boyer:
   name: "Brice Boyer"
   photo: /images/team-brice-boyer.jpg
   email: brice.boyer@capitalmanagers.fr
   memberships:
-    - { brand: cma, pole: experts, role: "Associé", specialty: "Spécialisé en stratégie patrimoniale & ingénierie fiscale" }
+    - { brand: cma, pole: associes, role: "Associé", specialty: "Stratégie patrimoniale & ingénierie fiscale" }
 benjamin-collomb:
   name: "Benjamin Collomb"
   photo: /images/team-benjamin-collomb.jpg
   email: benjamin.collomb@capitalmanagers.fr
   memberships:
-    - { brand: cma, pole: experts, role: "Associé", specialty: "Spécialisé en private equity immobilier" }
-sylvie-brien:
-  name: "Sylvie Brien"
-  photo: /images/team-sylvie-brien.jpg
-  email: sylvie.brien@capitalmanagers.fr
-  memberships:
-    - { brand: cma, pole: operations, role: "", specialty: "Spécialisée en Family Office" }
-pierre-marchais:
-  name: "Pierre Marchais"
-  photo: /images/team-pierre-marchais.jpg
-  email: pierre.marchais@capitalmanagers.fr
-  memberships:
-    - { brand: cma, pole: operations, role: "", specialty: "Spécialisé en ingénierie patrimoniale & relation clients" }
-carine-metahri:
-  name: "Carine Metahri"
-  photo: /images/team-carine-metahri.jpg
-  email: carine.metahri@capitalmanagers.fr
-  memberships:
-    - { brand: cma, pole: operations, role: "", specialty: "Spécialisée en ingénierie patrimoniale" }
-gang-li:
-  name: "Gang Li"
-  photo: /images/team-gang-li.jpg
-  email: gang.li@capitalmanagers.fr
-  memberships:
-    - { brand: cma, pole: operations, role: "", specialty: "Spécialisé en relation corporate et contrôle de gestion" }
-
-# --- Conformité (commune aux marques) --------------------------------------------
-nathalie-fitoussi:
-  name: "Nathalie Fitoussi"
-  photo: /images/team-nathalie-fitoussi.jpg
-  email: nathalie@financiale.fr
-  memberships:
-    - { brand: cma, pole: operations, role: "Responsable conformité" }
-    - { brand: financiale-gestion-privee, pole: operations, role: "Responsable conformité" }
-    - { brand: financiale-sport, pole: operations, role: "Responsable conformité" }
-
-# --- Financiale Gestion Privée (et Meyon) -----------------------------------------
+    - { brand: cma, pole: associes, role: "Associé", specialty: "Private equity immobilier" }
 anne-emmanuelle-bannier:
   name: "Anne-Emmanuelle Bannier"
   photo: /images/team-anne-emmanuelle-bannier.jpg
   email: anne@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Associée", specialty: "Spécialisée en allocation d'actifs, stratégie patrimoniale" }
-    - { brand: financiale-sport, pole: experts, role: "Associée", specialty: "Spécialisée en allocation d'actifs, stratégie patrimoniale" }
+    - { brand: financiale-gestion-privee, pole: associes, role: "Associée", specialty: "Stratégie patrimoniale et allocation d'actifs" }
+    - { brand: financiale-sport, pole: associes, role: "Associée", specialty: "Stratégie patrimoniale et allocation d'actifs" }
 ludovic-farnault:
   name: "Ludovic Farnault"
   photo: /images/team-ludovic-farnault.jpg
   email: ludovic@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Associé" }
+    - { brand: financiale-gestion-privee, pole: associes, role: "Associé", specialty: "Développement digital" }
 ophelie-rouet:
   name: "Ophélie Rouet"
   photo: /images/team-ophelie-rouet.jpg
   email: ophelie@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Associée" }
+    - { brand: financiale-gestion-privee, pole: associes, role: "Associée", specialty: "Développement digital" }
+
+# --- Senior Advisors ---
 jacques-loisel:
   name: "Jacques Loisel"
   photo: /images/team-jacques-loisel.jpg
   email: jacques@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Senior advisor" }
+    - { brand: financiale-gestion-privee, pole: seniors, role: "Senior advisor" }
 joel-villecroze:
   name: "Joël Villecroze"
   photo: /images/team-joel-villecroze.jpg
   email: joel@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Senior advisor", specialty: "Région Paca" }
+    - { brand: financiale-gestion-privee, pole: seniors, role: "Senior advisor", specialty: "Région Paca" }
+gentian-cani:
+  name: "Gentian Cani"
+  photo: /images/team-gentian-cani.jpg
+  email: gentian@financiale.fr
+  memberships:
+    - { brand: financiale-sport, pole: seniors, role: "Senior advisor" }
+
+# --- Ingénierie et conseil ---
 anne-sophie-burtschy:
   name: "Anne-Sophie Burtschy"
   photo: /images/team-anne-sophie-burtschy.jpg
   email: annesophie@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Gestion de patrimoine", specialty: "Spécialisée en marchés financiers" }
+    - { brand: financiale-gestion-privee, pole: ingenierie, role: "Gestion de patrimoine", specialty: "Marchés financiers" }
 charles-ventura:
   name: "Charles Ventura"
   photo: /images/team-charles-ventura.jpg
   email: charles@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Gestion de patrimoine", specialty: "Spécialisé en marchés financiers" }
-    - { brand: financiale-sport, pole: experts, role: "Gestion de patrimoine", specialty: "Spécialisé en marchés financiers" }
+    - { brand: financiale-gestion-privee, pole: ingenierie, role: "Gestion de patrimoine", specialty: "Offre immobilière" }
+    - { brand: financiale-sport, pole: ingenierie, role: "Gestion de patrimoine", specialty: "Offre immobilière" }
 constantin-de-la-monneraye:
   name: "Constantin de la Monneraye"
   photo: /images/team-constantin-de-la-monneraye.jpg
   email: constantin@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: experts, role: "Gestion de patrimoine" }
+    - { brand: financiale-gestion-privee, pole: ingenierie, role: "Gestion de patrimoine", specialty: "Marchés financiers" }
+    - { brand: financiale-sport, pole: ingenierie, role: "Gestion de patrimoine", specialty: "Marchés financiers" }
+pierre-marchais:
+  name: "Pierre Marchais"
+  photo: /images/team-pierre-marchais.jpg
+  email: pierre.marchais@capitalmanagers.fr
+  memberships:
+    - { brand: cma, pole: ingenierie, role: "Ingénierie patrimoniale et relations clients" }
+carine-metahri:
+  name: "Carine Metahri"
+  photo: /images/team-carine-metahri.jpg
+  email: carine.metahri@capitalmanagers.fr
+  memberships:
+    - { brand: cma, pole: ingenierie, role: "Ingénierie patrimoniale" }
+
+# --- Pilotage et conformité ---
+sylvie-brien:
+  name: "Sylvie Brien"
+  photo: /images/team-sylvie-brien.jpg
+  email: sylvie.brien@capitalmanagers.fr
+  memberships:
+    - { brand: cma, pole: pilotage, role: "Family office" }
+gang-li:
+  name: "Gang Li"
+  photo: /images/team-gang-li.jpg
+  email: gang.li@capitalmanagers.fr
+  memberships:
+    - { brand: cma, pole: pilotage, role: "Contrôle de gestion et relation corporate" }
+nathalie-fitoussi:
+  name: "Nathalie Fitoussi"
+  photo: /images/team-nathalie-fitoussi.jpg
+  email: nathalie@financiale.fr
+  memberships:
+    - { brand: cma, pole: pilotage, role: "Responsable conformité" }
+    - { brand: financiale-gestion-privee, pole: pilotage, role: "Responsable conformité" }
+    - { brand: financiale-sport, pole: pilotage, role: "Responsable conformité" }
 domitille-murat:
   name: "Domitille Murat"
   photo: /images/team-domitille-murat.jpg
   email: domitille@financiale.fr
   memberships:
-    - { brand: financiale-gestion-privee, pole: operations, role: "Chargée des opérations" }
-    - { brand: financiale-sport, pole: operations, role: "", specialty: "Spécialisée en reporting clients et consolidation" }
-
-# --- Financiale Sport ---------------------------------------------------------------
-gentian-cani:
-  name: "Gentian Cani"
-  photo: /images/team-gentian-cani.jpg
-  memberships:
-    - { brand: financiale-sport, pole: experts, role: "Senior advisor", specialty: "" }
+    - { brand: financiale-gestion-privee, pole: pilotage, role: "Chargée des opérations" }
+    - { brand: financiale-sport, pole: pilotage, role: "Chargée des opérations", specialty: "Reporting clients et consolidation" }
